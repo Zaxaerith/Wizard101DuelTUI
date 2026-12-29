@@ -1,0 +1,5096 @@
+{
+  "encounters": [
+    {
+      "boss_hp": 120,
+      "boss_school": "life",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 120,
+          "name": "Lost Soul",
+          "resist_pct": {
+            "life": 10
+          },
+          "school": "life",
+          "seat": 0,
+          "spell_ids": [
+            14,
+            10,
+            54
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "death": 15
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_life_lv1"
+        ],
+        "gold": 7,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 18
+      },
+      "id": "unicorn_way",
+      "name_key": "encounter.unicorn_way",
+      "optional_ally_seats": 0,
+      "order": 1,
+      "party_format": "1v1",
+      "recommended_level": 1,
+      "region_key": "region.wizard_city.unicorn_way",
+      "summary_key": "encounter.unicorn_way.summary",
+      "unlock_requires": [],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 240,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 240,
+          "name": "Rattlebones",
+          "resist_pct": {
+            "death": 30
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            39,
+            170,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 25
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 15,
+          "hp": 110,
+          "name": "Rattlebones Guard 1",
+          "resist_pct": {
+            "myth": 20
+          },
+          "school": "myth",
+          "seat": 1,
+          "spell_ids": [
+            43,
+            40,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 20
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_death_lv2"
+        ],
+        "gold": 14,
+        "spell_ids": [],
+        "xp": 36
+      },
+      "id": "rattlebones",
+      "name_key": "encounter.rattlebones",
+      "optional_ally_seats": 1,
+      "order": 2,
+      "party_format": "1v2",
+      "recommended_level": 2,
+      "region_key": "region.wizard_city.unicorn_way",
+      "summary_key": "encounter.rattlebones.summary",
+      "unlock_requires": [
+        "unicorn_way"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 310,
+      "boss_school": "storm",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 310,
+          "name": "Harvest Lord",
+          "resist_pct": {
+            "storm": 30
+          },
+          "school": "storm",
+          "seat": 0,
+          "spell_ids": [
+            8,
+            7,
+            13
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_storm_lv3"
+        ],
+        "gold": 21,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 54
+      },
+      "id": "harvest_lord",
+      "name_key": "encounter.harvest_lord",
+      "optional_ally_seats": 0,
+      "order": 3,
+      "party_format": "1v1",
+      "recommended_level": 3,
+      "region_key": "region.wizard_city.triton_avenue",
+      "summary_key": "encounter.harvest_lord.summary",
+      "unlock_requires": [
+        "rattlebones"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 390,
+      "boss_school": "myth",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 390,
+          "name": "General Akilles",
+          "resist_pct": {
+            "myth": 30
+          },
+          "school": "myth",
+          "seat": 0,
+          "spell_ids": [
+            43,
+            40,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 15,
+          "hp": 200,
+          "name": "General Akilles Guard 1",
+          "resist_pct": {
+            "death": 20
+          },
+          "school": "death",
+          "seat": 1,
+          "spell_ids": [
+            39,
+            170,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 20
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 18,
+          "hp": 190,
+          "name": "General Akilles Guard 2",
+          "resist_pct": {
+            "balance": 20
+          },
+          "school": "balance",
+          "seat": 2,
+          "spell_ids": [
+            5,
+            66,
+            93
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_myth_lv4"
+        ],
+        "gold": 28,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 72
+      },
+      "id": "general_akilles",
+      "name_key": "encounter.general_akilles",
+      "optional_ally_seats": 2,
+      "order": 4,
+      "party_format": "1v3",
+      "recommended_level": 4,
+      "region_key": "region.wizard_city.cyclops_lane",
+      "summary_key": "encounter.general_akilles.summary",
+      "unlock_requires": [
+        "harvest_lord"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 460,
+      "boss_school": "fire",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 460,
+          "name": "Alicane Swiftarrow",
+          "resist_pct": {
+            "fire": 30
+          },
+          "school": "fire",
+          "seat": 0,
+          "spell_ids": [
+            34,
+            29,
+            32
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_fire_lv5"
+        ],
+        "gold": 35,
+        "spell_ids": [],
+        "xp": 90
+      },
+      "id": "alicane_swiftarrow",
+      "name_key": "encounter.alicane_swiftarrow",
+      "optional_ally_seats": 0,
+      "order": 5,
+      "party_format": "1v1",
+      "recommended_level": 5,
+      "region_key": "region.wizard_city.firecat_alley",
+      "summary_key": "encounter.alicane_swiftarrow.summary",
+      "unlock_requires": [
+        "general_akilles"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 520,
+      "boss_school": "storm",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 520,
+          "name": "The Kraken",
+          "resist_pct": {
+            "storm": 30
+          },
+          "school": "storm",
+          "seat": 0,
+          "spell_ids": [
+            8,
+            7,
+            13
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 25
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 15,
+          "hp": 270,
+          "name": "The Kraken Guard 1",
+          "resist_pct": {
+            "fire": 20
+          },
+          "school": "fire",
+          "seat": 1,
+          "spell_ids": [
+            34,
+            29,
+            32
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 20
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_storm_lv6"
+        ],
+        "gold": 42,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 108
+      },
+      "id": "kraken",
+      "name_key": "encounter.kraken",
+      "optional_ally_seats": 1,
+      "order": 6,
+      "party_format": "1v2",
+      "recommended_level": 6,
+      "region_key": "region.wizard_city.triton_avenue",
+      "summary_key": "encounter.kraken.summary",
+      "unlock_requires": [
+        "alicane_swiftarrow"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 610,
+      "boss_school": "ice",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 610,
+          "name": "Prince Gobblestone",
+          "resist_pct": {
+            "ice": 30
+          },
+          "school": "ice",
+          "seat": 0,
+          "spell_ids": [
+            26,
+            17,
+            18
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 25
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 15,
+          "hp": 320,
+          "name": "Prince Gobblestone Guard 1",
+          "resist_pct": {
+            "ice": 20
+          },
+          "school": "ice",
+          "seat": 1,
+          "spell_ids": [
+            26,
+            17,
+            18
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 20
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 18,
+          "hp": 290,
+          "name": "Prince Gobblestone Guard 2",
+          "resist_pct": {
+            "storm": 20
+          },
+          "school": "storm",
+          "seat": 2,
+          "spell_ids": [
+            8,
+            7,
+            13
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 20
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 21,
+          "hp": 270,
+          "name": "Prince Gobblestone Guard 3",
+          "resist_pct": {
+            "myth": 20
+          },
+          "school": "myth",
+          "seat": 3,
+          "spell_ids": [
+            43,
+            40,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 20
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_ice_lv7"
+        ],
+        "gold": 49,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 126
+      },
+      "id": "prince_gobblestone",
+      "name_key": "encounter.prince_gobblestone",
+      "optional_ally_seats": 3,
+      "order": 7,
+      "party_format": "1v4",
+      "recommended_level": 7,
+      "region_key": "region.wizard_city.colossus_boulevard",
+      "summary_key": "encounter.prince_gobblestone.summary",
+      "unlock_requires": [
+        "kraken"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 720,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 720,
+          "name": "Foulgaze",
+          "resist_pct": {
+            "death": 30
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            39,
+            170,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_death_lv8"
+        ],
+        "gold": 56,
+        "spell_ids": [],
+        "xp": 144
+      },
+      "id": "foulgaze",
+      "name_key": "encounter.foulgaze",
+      "optional_ally_seats": 0,
+      "order": 8,
+      "party_format": "1v1",
+      "recommended_level": 8,
+      "region_key": "region.wizard_city.olde_town",
+      "summary_key": "encounter.foulgaze.summary",
+      "unlock_requires": [
+        "prince_gobblestone"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 850,
+      "boss_school": "myth",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 850,
+          "name": "Grubb",
+          "resist_pct": {
+            "myth": 30
+          },
+          "school": "myth",
+          "seat": 0,
+          "spell_ids": [
+            43,
+            40,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 15,
+          "hp": 440,
+          "name": "Grubb Guard 1",
+          "resist_pct": {
+            "myth": 20
+          },
+          "school": "myth",
+          "seat": 1,
+          "spell_ids": [
+            43,
+            40,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 20
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_myth_lv9"
+        ],
+        "gold": 63,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 162
+      },
+      "id": "grubb",
+      "name_key": "encounter.grubb",
+      "optional_ally_seats": 1,
+      "order": 9,
+      "party_format": "1v2",
+      "recommended_level": 9,
+      "region_key": "region.wizard_city.dark_cave",
+      "summary_key": "encounter.grubb.summary",
+      "unlock_requires": [
+        "foulgaze"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 1200,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 1200,
+          "name": "Lord Nightshade",
+          "resist_pct": {
+            "death": 40
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            39,
+            170,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_death_lv10"
+        ],
+        "gold": 70,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 180
+      },
+      "id": "lord_nightshade",
+      "name_key": "encounter.lord_nightshade",
+      "optional_ally_seats": 1,
+      "order": 10,
+      "party_format": "1v1",
+      "recommended_level": 10,
+      "region_key": "region.wizard_city.haunted_cave",
+      "summary_key": "encounter.lord_nightshade.summary",
+      "unlock_requires": [
+        "grubb"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 1000,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 1000,
+          "name": "Lady Blackhope",
+          "resist_pct": {
+            "death": 30
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            39,
+            170,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 25
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 15,
+          "hp": 520,
+          "name": "Lady Blackhope Guard 1",
+          "resist_pct": {
+            "death": 20
+          },
+          "school": "death",
+          "seat": 1,
+          "spell_ids": [
+            39,
+            170,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 20
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 18,
+          "hp": 480,
+          "name": "Lady Blackhope Guard 2",
+          "resist_pct": {
+            "balance": 20
+          },
+          "school": "balance",
+          "seat": 2,
+          "spell_ids": [
+            5,
+            66,
+            93
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_death_lv10"
+        ],
+        "gold": 70,
+        "spell_ids": [],
+        "xp": 180
+      },
+      "id": "lady_blackhope",
+      "name_key": "encounter.lady_blackhope",
+      "optional_ally_seats": 2,
+      "order": 11,
+      "party_format": "1v3",
+      "recommended_level": 10,
+      "region_key": "region.wizard_city.unicorn_way",
+      "summary_key": "encounter.lady_blackhope.summary",
+      "unlock_requires": [
+        "lord_nightshade"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 1150,
+      "boss_school": "fire",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 1150,
+          "name": "Iron Skull",
+          "resist_pct": {
+            "fire": 30
+          },
+          "school": "fire",
+          "seat": 0,
+          "spell_ids": [
+            32,
+            3,
+            2,
+            84
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_fire_lv11"
+        ],
+        "gold": 77,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 198
+      },
+      "id": "iron_skull",
+      "name_key": "encounter.iron_skull",
+      "optional_ally_seats": 0,
+      "order": 12,
+      "party_format": "1v1",
+      "recommended_level": 11,
+      "region_key": "region.wizard_city.firecat_alley",
+      "summary_key": "encounter.iron_skull.summary",
+      "unlock_requires": [
+        "lady_blackhope"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 1250,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 1250,
+          "name": "Krokopatra's Curse",
+          "resist_pct": {
+            "balance": 25
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            5,
+            66,
+            93,
+            113
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 15,
+          "hp": 650,
+          "name": "Krokopatra's Curse Guard 1",
+          "resist_pct": {
+            "fire": 20
+          },
+          "school": "fire",
+          "seat": 1,
+          "spell_ids": [
+            32,
+            3,
+            2,
+            84
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 20
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_balance_lv11"
+        ],
+        "gold": 77,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 198
+      },
+      "id": "krokopatra_preview",
+      "name_key": "encounter.krokopatra_preview",
+      "optional_ally_seats": 1,
+      "order": 13,
+      "party_format": "1v2",
+      "recommended_level": 11,
+      "region_key": "region.wizard_city.wizard_city",
+      "summary_key": "encounter.krokopatra_preview.summary",
+      "unlock_requires": [
+        "iron_skull"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 1400,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 1400,
+          "name": "Wizard City Challenge",
+          "resist_pct": {
+            "balance": 25
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            5,
+            66,
+            93,
+            113
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 15,
+          "hp": 730,
+          "name": "Wizard City Challenge Guard 1",
+          "resist_pct": {
+            "ice": 20
+          },
+          "school": "ice",
+          "seat": 1,
+          "spell_ids": [
+            18,
+            35,
+            44,
+            96
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 20
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 18,
+          "hp": 670,
+          "name": "Wizard City Challenge Guard 2",
+          "resist_pct": {
+            "storm": 20
+          },
+          "school": "storm",
+          "seat": 2,
+          "spell_ids": [
+            8,
+            13,
+            11,
+            69
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 20
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 21,
+          "hp": 620,
+          "name": "Wizard City Challenge Guard 3",
+          "resist_pct": {
+            "myth": 20
+          },
+          "school": "myth",
+          "seat": 3,
+          "spell_ids": [
+            40,
+            21,
+            1,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 20
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_wizard_city_balance_lv12"
+        ],
+        "gold": 84,
+        "spell_ids": [],
+        "xp": 216
+      },
+      "id": "wizard_city_trial",
+      "name_key": "encounter.wizard_city_trial",
+      "optional_ally_seats": 3,
+      "order": 14,
+      "party_format": "1v4",
+      "recommended_level": 12,
+      "region_key": "region.wizard_city.the_commons",
+      "summary_key": "encounter.wizard_city_trial.summary",
+      "unlock_requires": [
+        "krokopatra_preview"
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "boss_hp": 1500,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 1500,
+          "name": "Krokhotep",
+          "resist_pct": {
+            "balance": 40
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            5,
+            66,
+            93,
+            113
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_balance_lv12"
+        ],
+        "gold": 84,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 216
+      },
+      "id": "krokhotep",
+      "name_key": "encounter.krokhotep",
+      "optional_ally_seats": 0,
+      "order": 1,
+      "party_format": "1v1",
+      "recommended_level": 12,
+      "region_key": "region.krokotopia.oasis",
+      "summary_key": "encounter.krokhotep.summary",
+      "unlock_requires": [
+        "wizard_city_trial"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 1650,
+      "boss_school": "myth",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 1650,
+          "name": "Krok Guardian",
+          "resist_pct": {
+            "myth": 45
+          },
+          "school": "myth",
+          "seat": 0,
+          "spell_ids": [
+            40,
+            21,
+            1,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        },
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 15,
+          "hp": 860,
+          "name": "Krok Guardian Guard 1",
+          "resist_pct": {
+            "myth": 25
+          },
+          "school": "myth",
+          "seat": 1,
+          "spell_ids": [
+            40,
+            21,
+            1,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_myth_lv13"
+        ],
+        "gold": 91,
+        "spell_ids": [],
+        "xp": 234
+      },
+      "id": "krok_guardian",
+      "name_key": "encounter.krok_guardian",
+      "optional_ally_seats": 1,
+      "order": 2,
+      "party_format": "1v2",
+      "recommended_level": 13,
+      "region_key": "region.krokotopia.altar_of_kings",
+      "summary_key": "encounter.krok_guardian.summary",
+      "unlock_requires": [
+        "krokhotep"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 1800,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "apprentice",
+          "gold_drop_rate_pct": 12,
+          "hp": 1800,
+          "name": "Nakt",
+          "resist_pct": {
+            "death": 45
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            170,
+            45,
+            168,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_death_lv14"
+        ],
+        "gold": 98,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 252
+      },
+      "id": "nakt",
+      "name_key": "encounter.nakt",
+      "optional_ally_seats": 0,
+      "order": 3,
+      "party_format": "1v1",
+      "recommended_level": 14,
+      "region_key": "region.krokotopia.emperor_s_retreat",
+      "summary_key": "encounter.nakt.summary",
+      "unlock_requires": [
+        "krok_guardian"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 2100,
+      "boss_school": "myth",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 2100,
+          "name": "Krokosphinx",
+          "resist_pct": {
+            "myth": 45
+          },
+          "school": "myth",
+          "seat": 0,
+          "spell_ids": [
+            40,
+            21,
+            1,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 15,
+          "hp": 1090,
+          "name": "Krokosphinx Guard 1",
+          "resist_pct": {
+            "death": 25
+          },
+          "school": "death",
+          "seat": 1,
+          "spell_ids": [
+            170,
+            45,
+            168,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 18,
+          "hp": 1010,
+          "name": "Krokosphinx Guard 2",
+          "resist_pct": {
+            "balance": 25
+          },
+          "school": "balance",
+          "seat": 2,
+          "spell_ids": [
+            5,
+            66,
+            93,
+            113
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_myth_lv15"
+        ],
+        "gold": 105,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 270
+      },
+      "id": "krokosphinx",
+      "name_key": "encounter.krokosphinx",
+      "optional_ally_seats": 2,
+      "order": 4,
+      "party_format": "1v3",
+      "recommended_level": 15,
+      "region_key": "region.krokotopia.krokosphinx",
+      "summary_key": "encounter.krokosphinx.summary",
+      "unlock_requires": [
+        "nakt"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 2200,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 2200,
+          "name": "Amenhotep",
+          "resist_pct": {
+            "balance": 40
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            5,
+            66,
+            93,
+            113
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_balance_lv15"
+        ],
+        "gold": 105,
+        "spell_ids": [],
+        "xp": 270
+      },
+      "id": "amenhotep",
+      "name_key": "encounter.amenhotep",
+      "optional_ally_seats": 0,
+      "order": 5,
+      "party_format": "1v1",
+      "recommended_level": 15,
+      "region_key": "region.krokotopia.krokosphinx",
+      "summary_key": "encounter.amenhotep.summary",
+      "unlock_requires": [
+        "krokosphinx"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 2300,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 2300,
+          "name": "Nirini Sentinel",
+          "resist_pct": {
+            "balance": 40
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            5,
+            66,
+            93,
+            113
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 15,
+          "hp": 1200,
+          "name": "Nirini Sentinel Guard 1",
+          "resist_pct": {
+            "fire": 25
+          },
+          "school": "fire",
+          "seat": 1,
+          "spell_ids": [
+            32,
+            3,
+            2,
+            84
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_balance_lv16"
+        ],
+        "gold": 112,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 288
+      },
+      "id": "nirini_sentinel",
+      "name_key": "encounter.nirini_sentinel",
+      "optional_ally_seats": 1,
+      "order": 6,
+      "party_format": "1v2",
+      "recommended_level": 16,
+      "region_key": "region.krokotopia.royal_hall",
+      "summary_key": "encounter.nirini_sentinel.summary",
+      "unlock_requires": [
+        "amenhotep"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 2500,
+      "boss_school": "storm",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 2500,
+          "name": "Nirini Champion",
+          "resist_pct": {
+            "storm": 45
+          },
+          "school": "storm",
+          "seat": 0,
+          "spell_ids": [
+            8,
+            13,
+            11,
+            69
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 15,
+          "hp": 1300,
+          "name": "Nirini Champion Guard 1",
+          "resist_pct": {
+            "ice": 25
+          },
+          "school": "ice",
+          "seat": 1,
+          "spell_ids": [
+            18,
+            35,
+            44,
+            96
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 18,
+          "hp": 1200,
+          "name": "Nirini Champion Guard 2",
+          "resist_pct": {
+            "storm": 25
+          },
+          "school": "storm",
+          "seat": 2,
+          "spell_ids": [
+            8,
+            13,
+            11,
+            69
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 21,
+          "hp": 1100,
+          "name": "Nirini Champion Guard 3",
+          "resist_pct": {
+            "myth": 25
+          },
+          "school": "myth",
+          "seat": 3,
+          "spell_ids": [
+            40,
+            21,
+            1,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_storm_lv17"
+        ],
+        "gold": 119,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 306
+      },
+      "id": "nirini_champion",
+      "name_key": "encounter.nirini_champion",
+      "optional_ally_seats": 3,
+      "order": 7,
+      "party_format": "1v4",
+      "recommended_level": 17,
+      "region_key": "region.krokotopia.dig_site",
+      "summary_key": "encounter.nirini_champion.summary",
+      "unlock_requires": [
+        "nirini_sentinel"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 2700,
+      "boss_school": "fire",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 2700,
+          "name": "Sokar",
+          "resist_pct": {
+            "fire": 45
+          },
+          "school": "fire",
+          "seat": 0,
+          "spell_ids": [
+            32,
+            3,
+            2,
+            84
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_fire_lv18"
+        ],
+        "gold": 126,
+        "spell_ids": [],
+        "xp": 324
+      },
+      "id": "sokar",
+      "name_key": "encounter.sokar",
+      "optional_ally_seats": 1,
+      "order": 8,
+      "party_format": "1v1",
+      "recommended_level": 18,
+      "region_key": "region.krokotopia.emperor_s_retreat",
+      "summary_key": "encounter.sokar.summary",
+      "unlock_requires": [
+        "nirini_champion"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 2800,
+      "boss_school": "storm",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 2800,
+          "name": "Bez",
+          "resist_pct": {
+            "storm": 45
+          },
+          "school": "storm",
+          "seat": 0,
+          "spell_ids": [
+            8,
+            13,
+            11,
+            69
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 15,
+          "hp": 1460,
+          "name": "Bez Guard 1",
+          "resist_pct": {
+            "myth": 25
+          },
+          "school": "myth",
+          "seat": 1,
+          "spell_ids": [
+            40,
+            21,
+            1,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_storm_lv18"
+        ],
+        "gold": 126,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 324
+      },
+      "id": "bez",
+      "name_key": "encounter.bez",
+      "optional_ally_seats": 1,
+      "order": 9,
+      "party_format": "1v2",
+      "recommended_level": 18,
+      "region_key": "region.krokotopia.temple_of_storms",
+      "summary_key": "encounter.bez.summary",
+      "unlock_requires": [
+        "sokar"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 3200,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 3200,
+          "name": "Krokopatra",
+          "resist_pct": {
+            "balance": 40
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            5,
+            66,
+            93,
+            113
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_balance_lv19"
+        ],
+        "gold": 133,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 342
+      },
+      "id": "krokopatra",
+      "name_key": "encounter.krokopatra",
+      "optional_ally_seats": 1,
+      "order": 10,
+      "party_format": "1v1",
+      "recommended_level": 19,
+      "region_key": "region.krokotopia.temple_of_storms",
+      "summary_key": "encounter.krokopatra.summary",
+      "unlock_requires": [
+        "bez"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 3400,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 3400,
+          "name": "Mehen",
+          "resist_pct": {
+            "death": 45
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            170,
+            45,
+            168,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 15,
+          "hp": 1770,
+          "name": "Mehen Guard 1",
+          "resist_pct": {
+            "death": 25
+          },
+          "school": "death",
+          "seat": 1,
+          "spell_ids": [
+            170,
+            45,
+            168,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 18,
+          "hp": 1630,
+          "name": "Mehen Guard 2",
+          "resist_pct": {
+            "balance": 25
+          },
+          "school": "balance",
+          "seat": 2,
+          "spell_ids": [
+            5,
+            66,
+            93,
+            113
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_death_lv20"
+        ],
+        "gold": 140,
+        "spell_ids": [],
+        "xp": 360
+      },
+      "id": "mehen",
+      "name_key": "encounter.mehen",
+      "optional_ally_seats": 2,
+      "order": 11,
+      "party_format": "1v3",
+      "recommended_level": 20,
+      "region_key": "region.krokotopia.tomb_of_storms",
+      "summary_key": "encounter.mehen.summary",
+      "unlock_requires": [
+        "krokopatra"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 3500,
+      "boss_school": "myth",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 3500,
+          "name": "Sphinx Guardian",
+          "resist_pct": {
+            "myth": 45
+          },
+          "school": "myth",
+          "seat": 0,
+          "spell_ids": [
+            40,
+            21,
+            1,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_myth_lv20"
+        ],
+        "gold": 140,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 360
+      },
+      "id": "sphinx_guardian",
+      "name_key": "encounter.sphinx_guardian",
+      "optional_ally_seats": 1,
+      "order": 12,
+      "party_format": "1v1",
+      "recommended_level": 20,
+      "region_key": "region.krokotopia.krokosphinx",
+      "summary_key": "encounter.sphinx_guardian.summary",
+      "unlock_requires": [
+        "mehen"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 3700,
+      "boss_school": "fire",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 3700,
+          "name": "Krokotillian",
+          "resist_pct": {
+            "fire": 45
+          },
+          "school": "fire",
+          "seat": 0,
+          "spell_ids": [
+            32,
+            3,
+            2,
+            84
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 15,
+          "hp": 1920,
+          "name": "Krokotillian Guard 1",
+          "resist_pct": {
+            "fire": 25
+          },
+          "school": "fire",
+          "seat": 1,
+          "spell_ids": [
+            32,
+            3,
+            2,
+            84
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_fire_lv21"
+        ],
+        "gold": 147,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 378
+      },
+      "id": "krokotillian",
+      "name_key": "encounter.krokotillian",
+      "optional_ally_seats": 1,
+      "order": 13,
+      "party_format": "1v2",
+      "recommended_level": 21,
+      "region_key": "region.krokotopia.dig_site",
+      "summary_key": "encounter.krokotillian.summary",
+      "unlock_requires": [
+        "sphinx_guardian"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 3900,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 3900,
+          "name": "Krokotopia Challenge",
+          "resist_pct": {
+            "balance": 40
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            5,
+            66,
+            93,
+            113
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 15,
+          "hp": 2030,
+          "name": "Krokotopia Challenge Guard 1",
+          "resist_pct": {
+            "ice": 25
+          },
+          "school": "ice",
+          "seat": 1,
+          "spell_ids": [
+            18,
+            35,
+            44,
+            96
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 18,
+          "hp": 1870,
+          "name": "Krokotopia Challenge Guard 2",
+          "resist_pct": {
+            "storm": 25
+          },
+          "school": "storm",
+          "seat": 2,
+          "spell_ids": [
+            8,
+            13,
+            11,
+            69
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 21,
+          "hp": 1720,
+          "name": "Krokotopia Challenge Guard 3",
+          "resist_pct": {
+            "myth": 25
+          },
+          "school": "myth",
+          "seat": 3,
+          "spell_ids": [
+            40,
+            21,
+            1,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_krokotopia_balance_lv22"
+        ],
+        "gold": 154,
+        "spell_ids": [],
+        "xp": 396
+      },
+      "id": "krokotopia_trial",
+      "name_key": "encounter.krokotopia_trial",
+      "optional_ally_seats": 3,
+      "order": 14,
+      "party_format": "1v4",
+      "recommended_level": 22,
+      "region_key": "region.krokotopia.tomb_of_storms",
+      "summary_key": "encounter.krokotopia_trial.summary",
+      "unlock_requires": [
+        "krokotillian"
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "boss_hp": 4100,
+      "boss_school": "storm",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 4100,
+          "name": "Regent's Square",
+          "resist_pct": {
+            "storm": 60
+          },
+          "school": "storm",
+          "seat": 0,
+          "spell_ids": [
+            8,
+            13,
+            11,
+            69
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_storm_lv22"
+        ],
+        "gold": 154,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 396
+      },
+      "id": "regents_square",
+      "name_key": "encounter.regents_square",
+      "optional_ally_seats": 1,
+      "order": 1,
+      "party_format": "1v1",
+      "recommended_level": 22,
+      "region_key": "region.marleybone.regent_s_square",
+      "summary_key": "encounter.regents_square.summary",
+      "unlock_requires": [
+        "krokotopia_trial"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 4300,
+      "boss_school": "myth",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 4300,
+          "name": "Hyde Park",
+          "resist_pct": {
+            "myth": 60
+          },
+          "school": "myth",
+          "seat": 0,
+          "spell_ids": [
+            40,
+            21,
+            1,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 30
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 15,
+          "hp": 2240,
+          "name": "Hyde Park Guard 1",
+          "resist_pct": {
+            "myth": 30
+          },
+          "school": "myth",
+          "seat": 1,
+          "spell_ids": [
+            40,
+            21,
+            1,
+            76
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_myth_lv23"
+        ],
+        "gold": 161,
+        "spell_ids": [],
+        "xp": 414
+      },
+      "id": "hyde_park",
+      "name_key": "encounter.hyde_park",
+      "optional_ally_seats": 1,
+      "order": 2,
+      "party_format": "1v2",
+      "recommended_level": 23,
+      "region_key": "region.marleybone.hyde_park",
+      "summary_key": "encounter.hyde_park.summary",
+      "unlock_requires": [
+        "regents_square"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 4500,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 4500,
+          "name": "Chelsea Court",
+          "resist_pct": {
+            "death": 60
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            170,
+            45,
+            168,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_death_lv24"
+        ],
+        "gold": 168,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 432
+      },
+      "id": "chelsea_court",
+      "name_key": "encounter.chelsea_court",
+      "optional_ally_seats": 1,
+      "order": 3,
+      "party_format": "1v1",
+      "recommended_level": 24,
+      "region_key": "region.marleybone.chelsea_court",
+      "summary_key": "encounter.chelsea_court.summary",
+      "unlock_requires": [
+        "hyde_park"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 4800,
+      "boss_school": "fire",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 4800,
+          "name": "The Ironworks",
+          "resist_pct": {
+            "fire": 60
+          },
+          "school": "fire",
+          "seat": 0,
+          "spell_ids": [
+            32,
+            3,
+            2,
+            84
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 30
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 15,
+          "hp": 2500,
+          "name": "The Ironworks Guard 1",
+          "resist_pct": {
+            "death": 30
+          },
+          "school": "death",
+          "seat": 1,
+          "spell_ids": [
+            170,
+            45,
+            168,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 18,
+          "hp": 2300,
+          "name": "The Ironworks Guard 2",
+          "resist_pct": {
+            "balance": 30
+          },
+          "school": "balance",
+          "seat": 2,
+          "spell_ids": [
+            5,
+            66,
+            93,
+            113
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_fire_lv25"
+        ],
+        "gold": 175,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 450
+      },
+      "id": "ironworks",
+      "name_key": "encounter.ironworks",
+      "optional_ally_seats": 2,
+      "order": 4,
+      "party_format": "1v3",
+      "recommended_level": 25,
+      "region_key": "region.marleybone.ironworks",
+      "summary_key": "encounter.ironworks.summary",
+      "unlock_requires": [
+        "chelsea_court"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 5100,
+      "boss_school": "storm",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 5100,
+          "name": "Katzenstein's Lab",
+          "resist_pct": {
+            "storm": 60
+          },
+          "school": "storm",
+          "seat": 0,
+          "spell_ids": [
+            11,
+            13,
+            69,
+            99
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_storm_lv26"
+        ],
+        "gold": 182,
+        "spell_ids": [],
+        "xp": 468
+      },
+      "id": "katzenstein",
+      "name_key": "encounter.katzenstein",
+      "optional_ally_seats": 1,
+      "order": 5,
+      "party_format": "1v1",
+      "recommended_level": 26,
+      "region_key": "region.marleybone.katzenstein_s_lab",
+      "summary_key": "encounter.katzenstein.summary",
+      "unlock_requires": [
+        "ironworks"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 5400,
+      "boss_school": "myth",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 5400,
+          "name": "Big Ben",
+          "resist_pct": {
+            "myth": 60
+          },
+          "school": "myth",
+          "seat": 0,
+          "spell_ids": [
+            21,
+            1,
+            76,
+            106
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 30
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 15,
+          "hp": 2810,
+          "name": "Big Ben Guard 1",
+          "resist_pct": {
+            "fire": 30
+          },
+          "school": "fire",
+          "seat": 1,
+          "spell_ids": [
+            2,
+            30,
+            22,
+            84
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_myth_lv27"
+        ],
+        "gold": 189,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 486
+      },
+      "id": "big_ben",
+      "name_key": "encounter.big_ben",
+      "optional_ally_seats": 1,
+      "order": 6,
+      "party_format": "1v2",
+      "recommended_level": 27,
+      "region_key": "region.marleybone.big_ben",
+      "summary_key": "encounter.big_ben.summary",
+      "unlock_requires": [
+        "katzenstein"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 5600,
+      "boss_school": "ice",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 5600,
+          "name": "Private K. E. Ellington",
+          "resist_pct": {
+            "ice": 60
+          },
+          "school": "ice",
+          "seat": 0,
+          "spell_ids": [
+            44,
+            16,
+            41,
+            96
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 30
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 15,
+          "hp": 2910,
+          "name": "Private K. E. Ellington Guard 1",
+          "resist_pct": {
+            "ice": 30
+          },
+          "school": "ice",
+          "seat": 1,
+          "spell_ids": [
+            44,
+            16,
+            41,
+            96
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 18,
+          "hp": 2690,
+          "name": "Private K. E. Ellington Guard 2",
+          "resist_pct": {
+            "storm": 30
+          },
+          "school": "storm",
+          "seat": 2,
+          "spell_ids": [
+            11,
+            13,
+            69,
+            99
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 25
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 21,
+          "hp": 2460,
+          "name": "Private K. E. Ellington Guard 3",
+          "resist_pct": {
+            "myth": 30
+          },
+          "school": "myth",
+          "seat": 3,
+          "spell_ids": [
+            21,
+            1,
+            76,
+            106
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_ice_lv27"
+        ],
+        "gold": 189,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 486
+      },
+      "id": "ellington",
+      "name_key": "encounter.ellington",
+      "optional_ally_seats": 3,
+      "order": 7,
+      "party_format": "1v4",
+      "recommended_level": 27,
+      "region_key": "region.marleybone.scotland_yard",
+      "summary_key": "encounter.ellington.summary",
+      "unlock_requires": [
+        "big_ben"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 5800,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 5800,
+          "name": "Knight's Court",
+          "resist_pct": {
+            "death": 60
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            45,
+            168,
+            167,
+            88
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_death_lv28"
+        ],
+        "gold": 196,
+        "spell_ids": [],
+        "xp": 504
+      },
+      "id": "knights_court",
+      "name_key": "encounter.knights_court",
+      "optional_ally_seats": 1,
+      "order": 8,
+      "party_format": "1v1",
+      "recommended_level": 28,
+      "region_key": "region.marleybone.knight_s_court",
+      "summary_key": "encounter.knights_court.summary",
+      "unlock_requires": [
+        "ellington"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 6000,
+      "boss_school": "storm",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 6000,
+          "name": "Counterweight East",
+          "resist_pct": {
+            "storm": 60
+          },
+          "school": "storm",
+          "seat": 0,
+          "spell_ids": [
+            11,
+            13,
+            69,
+            99
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 30
+          }
+        },
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 15,
+          "hp": 3120,
+          "name": "Counterweight East Guard 1",
+          "resist_pct": {
+            "myth": 30
+          },
+          "school": "myth",
+          "seat": 1,
+          "spell_ids": [
+            21,
+            1,
+            76,
+            106
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_storm_lv29"
+        ],
+        "gold": 203,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 522
+      },
+      "id": "counterweight_east",
+      "name_key": "encounter.counterweight_east",
+      "optional_ally_seats": 1,
+      "order": 9,
+      "party_format": "1v2",
+      "recommended_level": 29,
+      "region_key": "region.marleybone.counterweight_east",
+      "summary_key": "encounter.counterweight_east.summary",
+      "unlock_requires": [
+        "knights_court"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 6200,
+      "boss_school": "myth",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "initiate",
+          "gold_drop_rate_pct": 12,
+          "hp": 6200,
+          "name": "Counterweight West",
+          "resist_pct": {
+            "myth": 60
+          },
+          "school": "myth",
+          "seat": 0,
+          "spell_ids": [
+            21,
+            1,
+            76,
+            106
+          ],
+          "starting_power_pips": 0,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_myth_lv29"
+        ],
+        "gold": 203,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 522
+      },
+      "id": "counterweight_west",
+      "name_key": "encounter.counterweight_west",
+      "optional_ally_seats": 1,
+      "order": 10,
+      "party_format": "1v1",
+      "recommended_level": 29,
+      "region_key": "region.marleybone.counterweight_west",
+      "summary_key": "encounter.counterweight_west.summary",
+      "unlock_requires": [
+        "counterweight_east"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 7000,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 7000,
+          "name": "Meowiarty",
+          "resist_pct": {
+            "death": 60
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            45,
+            168,
+            167,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 15,
+          "hp": 3640,
+          "name": "Meowiarty Guard 1",
+          "resist_pct": {
+            "death": 30
+          },
+          "school": "death",
+          "seat": 1,
+          "spell_ids": [
+            45,
+            168,
+            167,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 25
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 18,
+          "hp": 3360,
+          "name": "Meowiarty Guard 2",
+          "resist_pct": {
+            "balance": 30
+          },
+          "school": "balance",
+          "seat": 2,
+          "spell_ids": [
+            5,
+            20,
+            66,
+            93
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_death_lv30"
+        ],
+        "gold": 210,
+        "spell_ids": [],
+        "xp": 540
+      },
+      "id": "meowiarty",
+      "name_key": "encounter.meowiarty",
+      "optional_ally_seats": 2,
+      "order": 11,
+      "party_format": "1v3",
+      "recommended_level": 30,
+      "region_key": "region.marleybone.big_ben",
+      "summary_key": "encounter.meowiarty.summary",
+      "unlock_requires": [
+        "counterweight_west"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 8000,
+      "boss_school": "storm",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 8000,
+          "name": "Zeus Sky Father",
+          "resist_pct": {
+            "storm": 60
+          },
+          "school": "storm",
+          "seat": 0,
+          "spell_ids": [
+            11,
+            13,
+            69,
+            99
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_storm_lv30"
+        ],
+        "gold": 210,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 540
+      },
+      "id": "zeus_olympus",
+      "name_key": "encounter.zeus_olympus",
+      "optional_ally_seats": 1,
+      "order": 12,
+      "party_format": "1v1",
+      "recommended_level": 30,
+      "region_key": "region.marleybone.mount_olympus",
+      "summary_key": "encounter.zeus_olympus.summary",
+      "unlock_requires": [
+        "meowiarty"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 7200,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 7200,
+          "name": "Marleybone Challenge",
+          "resist_pct": {
+            "balance": 45
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            5,
+            20,
+            66,
+            93
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 15,
+          "hp": 3740,
+          "name": "Marleybone Challenge Guard 1",
+          "resist_pct": {
+            "fire": 30
+          },
+          "school": "fire",
+          "seat": 1,
+          "spell_ids": [
+            2,
+            30,
+            22,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_marleybone_balance_lv32"
+        ],
+        "gold": 224,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 576
+      },
+      "id": "marleybone_trial",
+      "name_key": "encounter.marleybone_trial",
+      "optional_ally_seats": 2,
+      "order": 13,
+      "party_format": "1v2",
+      "recommended_level": 32,
+      "region_key": "region.marleybone.big_ben",
+      "summary_key": "encounter.marleybone_trial.summary",
+      "unlock_requires": [
+        "zeus_olympus"
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "boss_hp": 7400,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 7400,
+          "name": "Jade Palace",
+          "resist_pct": {
+            "balance": 50
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            5,
+            20,
+            66,
+            93
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_balance_lv32"
+        ],
+        "gold": 224,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 576
+      },
+      "id": "jade_palace",
+      "name_key": "encounter.jade_palace",
+      "optional_ally_seats": 2,
+      "order": 1,
+      "party_format": "1v1",
+      "recommended_level": 32,
+      "region_key": "region.mooshu.jade_palace",
+      "summary_key": "encounter.jade_palace.summary",
+      "unlock_requires": [
+        "marleybone_trial"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 7600,
+      "boss_school": "fire",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 7600,
+          "name": "Hametsu Village",
+          "resist_pct": {
+            "fire": 70
+          },
+          "school": "fire",
+          "seat": 0,
+          "spell_ids": [
+            2,
+            30,
+            22,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 30
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 15,
+          "hp": 3950,
+          "name": "Hametsu Village Guard 1",
+          "resist_pct": {
+            "myth": 35
+          },
+          "school": "myth",
+          "seat": 1,
+          "spell_ids": [
+            21,
+            1,
+            76,
+            106
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_fire_lv33"
+        ],
+        "gold": 231,
+        "spell_ids": [],
+        "xp": 594
+      },
+      "id": "hametsu_village",
+      "name_key": "encounter.hametsu_village",
+      "optional_ally_seats": 2,
+      "order": 2,
+      "party_format": "1v2",
+      "recommended_level": 33,
+      "region_key": "region.mooshu.hametsu_village",
+      "summary_key": "encounter.hametsu_village.summary",
+      "unlock_requires": [
+        "jade_palace"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 7800,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 7800,
+          "name": "Ancient Burial Grounds",
+          "resist_pct": {
+            "death": 70
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            45,
+            168,
+            167,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_death_lv34"
+        ],
+        "gold": 238,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 612
+      },
+      "id": "ancient_burial",
+      "name_key": "encounter.ancient_burial",
+      "optional_ally_seats": 2,
+      "order": 3,
+      "party_format": "1v1",
+      "recommended_level": 34,
+      "region_key": "region.mooshu.ancient_burial_grounds",
+      "summary_key": "encounter.ancient_burial.summary",
+      "unlock_requires": [
+        "hametsu_village"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 8000,
+      "boss_school": "life",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 8000,
+          "name": "Shirataki Temple",
+          "resist_pct": {
+            "life": 70
+          },
+          "school": "life",
+          "seat": 0,
+          "spell_ids": [
+            9,
+            42,
+            49,
+            79
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "death": 30
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 15,
+          "hp": 4160,
+          "name": "Shirataki Temple Guard 1",
+          "resist_pct": {
+            "death": 35
+          },
+          "school": "death",
+          "seat": 1,
+          "spell_ids": [
+            45,
+            168,
+            167,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 25
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 18,
+          "hp": 3840,
+          "name": "Shirataki Temple Guard 2",
+          "resist_pct": {
+            "balance": 35
+          },
+          "school": "balance",
+          "seat": 2,
+          "spell_ids": [
+            5,
+            20,
+            66,
+            93
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_life_lv35"
+        ],
+        "gold": 245,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 630
+      },
+      "id": "shiratori_temple",
+      "name_key": "encounter.shiratori_temple",
+      "optional_ally_seats": 2,
+      "order": 4,
+      "party_format": "1v3",
+      "recommended_level": 35,
+      "region_key": "region.mooshu.shirataki_temple",
+      "summary_key": "encounter.shiratori_temple.summary",
+      "unlock_requires": [
+        "ancient_burial"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 8200,
+      "boss_school": "fire",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 8200,
+          "name": "Crimson Fields",
+          "resist_pct": {
+            "fire": 70
+          },
+          "school": "fire",
+          "seat": 0,
+          "spell_ids": [
+            2,
+            30,
+            22,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_fire_lv36"
+        ],
+        "gold": 252,
+        "spell_ids": [],
+        "xp": 648
+      },
+      "id": "crimson_fields",
+      "name_key": "encounter.crimson_fields",
+      "optional_ally_seats": 2,
+      "order": 5,
+      "party_format": "1v1",
+      "recommended_level": 36,
+      "region_key": "region.mooshu.crimson_fields",
+      "summary_key": "encounter.crimson_fields.summary",
+      "unlock_requires": [
+        "shiratori_temple"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 8500,
+      "boss_school": "fire",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 8500,
+          "name": "War Oni",
+          "resist_pct": {
+            "fire": 70
+          },
+          "school": "fire",
+          "seat": 0,
+          "spell_ids": [
+            2,
+            30,
+            22,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 30
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 15,
+          "hp": 4420,
+          "name": "War Oni Guard 1",
+          "resist_pct": {
+            "fire": 35
+          },
+          "school": "fire",
+          "seat": 1,
+          "spell_ids": [
+            2,
+            30,
+            22,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_fire_lv37"
+        ],
+        "gold": 259,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 666
+      },
+      "id": "war_oni",
+      "name_key": "encounter.war_oni",
+      "optional_ally_seats": 2,
+      "order": 6,
+      "party_format": "1v2",
+      "recommended_level": 37,
+      "region_key": "region.mooshu.crimson_fields",
+      "summary_key": "encounter.war_oni.summary",
+      "unlock_requires": [
+        "crimson_fields"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 8700,
+      "boss_school": "ice",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 8700,
+          "name": "Shirou Tate",
+          "resist_pct": {
+            "ice": 70
+          },
+          "school": "ice",
+          "seat": 0,
+          "spell_ids": [
+            44,
+            16,
+            41,
+            96
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 30
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 15,
+          "hp": 4520,
+          "name": "Shirou Tate Guard 1",
+          "resist_pct": {
+            "ice": 35
+          },
+          "school": "ice",
+          "seat": 1,
+          "spell_ids": [
+            44,
+            16,
+            41,
+            96
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 25
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 18,
+          "hp": 4180,
+          "name": "Shirou Tate Guard 2",
+          "resist_pct": {
+            "storm": 35
+          },
+          "school": "storm",
+          "seat": 2,
+          "spell_ids": [
+            11,
+            13,
+            69,
+            99
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 25
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 21,
+          "hp": 3830,
+          "name": "Shirou Tate Guard 3",
+          "resist_pct": {
+            "myth": 35
+          },
+          "school": "myth",
+          "seat": 3,
+          "spell_ids": [
+            21,
+            1,
+            76,
+            106
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_ice_lv38"
+        ],
+        "gold": 266,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 684
+      },
+      "id": "shirou_tate",
+      "name_key": "encounter.shirou_tate",
+      "optional_ally_seats": 3,
+      "order": 7,
+      "party_format": "1v4",
+      "recommended_level": 38,
+      "region_key": "region.mooshu.shirataki_temple",
+      "summary_key": "encounter.shirou_tate.summary",
+      "unlock_requires": [
+        "war_oni"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 8900,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 8900,
+          "name": "Toshio",
+          "resist_pct": {
+            "balance": 50
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            5,
+            20,
+            66,
+            93
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_balance_lv39"
+        ],
+        "gold": 273,
+        "spell_ids": [],
+        "xp": 702
+      },
+      "id": "toshio",
+      "name_key": "encounter.toshio",
+      "optional_ally_seats": 2,
+      "order": 8,
+      "party_format": "1v1",
+      "recommended_level": 39,
+      "region_key": "region.mooshu.jade_palace",
+      "summary_key": "encounter.toshio.summary",
+      "unlock_requires": [
+        "shirou_tate"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 9200,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 9200,
+          "name": "Plague Oni",
+          "resist_pct": {
+            "death": 70
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            45,
+            168,
+            167,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 15,
+          "hp": 4780,
+          "name": "Plague Oni Guard 1",
+          "resist_pct": {
+            "myth": 35
+          },
+          "school": "myth",
+          "seat": 1,
+          "spell_ids": [
+            21,
+            1,
+            76,
+            106
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_death_lv40"
+        ],
+        "gold": 280,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 720
+      },
+      "id": "plague_oni",
+      "name_key": "encounter.plague_oni",
+      "optional_ally_seats": 2,
+      "order": 9,
+      "party_format": "1v2",
+      "recommended_level": 40,
+      "region_key": "region.mooshu.village_of_sorrow",
+      "summary_key": "encounter.plague_oni.summary",
+      "unlock_requires": [
+        "toshio"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 9500,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 9500,
+          "name": "Death Oni",
+          "resist_pct": {
+            "death": 70
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            45,
+            168,
+            167,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_death_lv40"
+        ],
+        "gold": 280,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 720
+      },
+      "id": "death_oni",
+      "name_key": "encounter.death_oni",
+      "optional_ally_seats": 2,
+      "order": 10,
+      "party_format": "1v1",
+      "recommended_level": 40,
+      "region_key": "region.mooshu.village_of_sorrow",
+      "summary_key": "encounter.death_oni.summary",
+      "unlock_requires": [
+        "plague_oni"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 9700,
+      "boss_school": "myth",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 9700,
+          "name": "Plague Oni's Guard",
+          "resist_pct": {
+            "myth": 70
+          },
+          "school": "myth",
+          "seat": 0,
+          "spell_ids": [
+            21,
+            1,
+            171,
+            76
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 30
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 15,
+          "hp": 5040,
+          "name": "Plague Oni's Guard 1",
+          "resist_pct": {
+            "death": 35
+          },
+          "school": "death",
+          "seat": 1,
+          "spell_ids": [
+            168,
+            167,
+            169,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 25
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 18,
+          "hp": 4660,
+          "name": "Plague Oni's Guard 2",
+          "resist_pct": {
+            "balance": 35
+          },
+          "school": "balance",
+          "seat": 2,
+          "spell_ids": [
+            20,
+            74,
+            66,
+            93
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_myth_lv41"
+        ],
+        "gold": 287,
+        "spell_ids": [],
+        "xp": 738
+      },
+      "id": "plague_guard",
+      "name_key": "encounter.plague_guard",
+      "optional_ally_seats": 2,
+      "order": 11,
+      "party_format": "1v3",
+      "recommended_level": 41,
+      "region_key": "region.mooshu.village_of_sorrow",
+      "summary_key": "encounter.plague_guard.summary",
+      "unlock_requires": [
+        "death_oni"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 10000,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 10000,
+          "name": "Jade Oni",
+          "resist_pct": {
+            "balance": 50
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            20,
+            74,
+            66,
+            93
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_balance_lv42"
+        ],
+        "gold": 294,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 756
+      },
+      "id": "jade_oni",
+      "name_key": "encounter.jade_oni",
+      "optional_ally_seats": 2,
+      "order": 12,
+      "party_format": "1v1",
+      "recommended_level": 42,
+      "region_key": "region.mooshu.jade_palace",
+      "summary_key": "encounter.jade_oni.summary",
+      "unlock_requires": [
+        "plague_guard"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 10200,
+      "boss_school": "life",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 10200,
+          "name": "MooShu Challenge",
+          "resist_pct": {
+            "life": 70
+          },
+          "school": "life",
+          "seat": 0,
+          "spell_ids": [
+            42,
+            52,
+            27,
+            79
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "death": 30
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 15,
+          "hp": 5300,
+          "name": "MooShu Challenge Guard 1",
+          "resist_pct": {
+            "fire": 35
+          },
+          "school": "fire",
+          "seat": 1,
+          "spell_ids": [
+            2,
+            22,
+            33,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 25
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_mooshu_life_lv42"
+        ],
+        "gold": 294,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 756
+      },
+      "id": "mooshu_trial",
+      "name_key": "encounter.mooshu_trial",
+      "optional_ally_seats": 2,
+      "order": 13,
+      "party_format": "1v2",
+      "recommended_level": 42,
+      "region_key": "region.mooshu.jade_palace",
+      "summary_key": "encounter.mooshu_trial.summary",
+      "unlock_requires": [
+        "jade_oni"
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "boss_hp": 10400,
+      "boss_school": "fire",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 10400,
+          "name": "The Basilica",
+          "resist_pct": {
+            "fire": 75
+          },
+          "school": "fire",
+          "seat": 0,
+          "spell_ids": [
+            2,
+            22,
+            33,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_fire_lv42"
+        ],
+        "gold": 294,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 756
+      },
+      "id": "basilica",
+      "name_key": "encounter.basilica",
+      "optional_ally_seats": 2,
+      "order": 1,
+      "party_format": "1v1",
+      "recommended_level": 42,
+      "region_key": "region.dragonspyre.the_basilica",
+      "summary_key": "encounter.basilica.summary",
+      "unlock_requires": [
+        "mooshu_trial"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 10600,
+      "boss_school": "myth",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 10600,
+          "name": "The Atheneum",
+          "resist_pct": {
+            "myth": 75
+          },
+          "school": "myth",
+          "seat": 0,
+          "spell_ids": [
+            21,
+            1,
+            171,
+            76
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 30
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 15,
+          "hp": 5510,
+          "name": "The Atheneum Guard 1",
+          "resist_pct": {
+            "myth": 40
+          },
+          "school": "myth",
+          "seat": 1,
+          "spell_ids": [
+            21,
+            1,
+            171,
+            76
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_myth_lv43"
+        ],
+        "gold": 301,
+        "spell_ids": [],
+        "xp": 774
+      },
+      "id": "atheneum",
+      "name_key": "encounter.atheneum",
+      "optional_ally_seats": 2,
+      "order": 2,
+      "party_format": "1v2",
+      "recommended_level": 43,
+      "region_key": "region.dragonspyre.the_atheneum",
+      "summary_key": "encounter.atheneum.summary",
+      "unlock_requires": [
+        "basilica"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 10800,
+      "boss_school": "ice",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 10800,
+          "name": "Crystal Grove",
+          "resist_pct": {
+            "ice": 75
+          },
+          "school": "ice",
+          "seat": 0,
+          "spell_ids": [
+            44,
+            41,
+            25,
+            96
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_ice_lv43"
+        ],
+        "gold": 301,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 774
+      },
+      "id": "crystal_grove",
+      "name_key": "encounter.crystal_grove",
+      "optional_ally_seats": 2,
+      "order": 3,
+      "party_format": "1v1",
+      "recommended_level": 43,
+      "region_key": "region.dragonspyre.crystal_grove",
+      "summary_key": "encounter.crystal_grove.summary",
+      "unlock_requires": [
+        "atheneum"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 11000,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 11000,
+          "name": "The Grand Chasm",
+          "resist_pct": {
+            "balance": 55
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            20,
+            74,
+            66,
+            93
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 15,
+          "hp": 5720,
+          "name": "The Grand Chasm Guard 1",
+          "resist_pct": {
+            "death": 40
+          },
+          "school": "death",
+          "seat": 1,
+          "spell_ids": [
+            168,
+            167,
+            169,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        },
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 18,
+          "hp": 5280,
+          "name": "The Grand Chasm Guard 2",
+          "resist_pct": {
+            "balance": 40
+          },
+          "school": "balance",
+          "seat": 2,
+          "spell_ids": [
+            20,
+            74,
+            66,
+            93
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_balance_lv44"
+        ],
+        "gold": 308,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 792
+      },
+      "id": "grand_chasm",
+      "name_key": "encounter.grand_chasm",
+      "optional_ally_seats": 2,
+      "order": 4,
+      "party_format": "1v3",
+      "recommended_level": 44,
+      "region_key": "region.dragonspyre.grand_chasm",
+      "summary_key": "encounter.grand_chasm.summary",
+      "unlock_requires": [
+        "crystal_grove"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 11200,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "adept",
+          "gold_drop_rate_pct": 12,
+          "hp": 11200,
+          "name": "The Necropolis",
+          "resist_pct": {
+            "death": 75
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            168,
+            167,
+            169,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_death_lv44"
+        ],
+        "gold": 308,
+        "spell_ids": [],
+        "xp": 792
+      },
+      "id": "necropolis",
+      "name_key": "encounter.necropolis",
+      "optional_ally_seats": 2,
+      "order": 5,
+      "party_format": "1v1",
+      "recommended_level": 44,
+      "region_key": "region.dragonspyre.necropolis",
+      "summary_key": "encounter.necropolis.summary",
+      "unlock_requires": [
+        "grand_chasm"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 11500,
+      "boss_school": "myth",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 12,
+          "hp": 11500,
+          "name": "The Labyrinth",
+          "resist_pct": {
+            "myth": 75
+          },
+          "school": "myth",
+          "seat": 0,
+          "spell_ids": [
+            21,
+            1,
+            171,
+            76
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 30
+          }
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 15,
+          "hp": 5980,
+          "name": "The Labyrinth Guard 1",
+          "resist_pct": {
+            "fire": 40
+          },
+          "school": "fire",
+          "seat": 1,
+          "spell_ids": [
+            2,
+            22,
+            33,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_myth_lv45"
+        ],
+        "gold": 315,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 810
+      },
+      "id": "labyrinth",
+      "name_key": "encounter.labyrinth",
+      "optional_ally_seats": 2,
+      "order": 6,
+      "party_format": "1v2",
+      "recommended_level": 45,
+      "region_key": "region.dragonspyre.labyrinth",
+      "summary_key": "encounter.labyrinth.summary",
+      "unlock_requires": [
+        "necropolis"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 11800,
+      "boss_school": "fire",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 12,
+          "hp": 11800,
+          "name": "Great Spyre Approach",
+          "resist_pct": {
+            "fire": 75
+          },
+          "school": "fire",
+          "seat": 0,
+          "spell_ids": [
+            2,
+            22,
+            33,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 30
+          }
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 15,
+          "hp": 6140,
+          "name": "Great Spyre Approach Guard 1",
+          "resist_pct": {
+            "ice": 40
+          },
+          "school": "ice",
+          "seat": 1,
+          "spell_ids": [
+            44,
+            41,
+            25,
+            96
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 30
+          }
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 18,
+          "hp": 5660,
+          "name": "Great Spyre Approach Guard 2",
+          "resist_pct": {
+            "storm": 40
+          },
+          "school": "storm",
+          "seat": 2,
+          "spell_ids": [
+            11,
+            172,
+            69,
+            94
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 30
+          }
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 21,
+          "hp": 5190,
+          "name": "Great Spyre Approach Guard 3",
+          "resist_pct": {
+            "myth": 40
+          },
+          "school": "myth",
+          "seat": 3,
+          "spell_ids": [
+            21,
+            1,
+            171,
+            76
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_fire_lv46"
+        ],
+        "gold": 322,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 828
+      },
+      "id": "great_spyre_approach",
+      "name_key": "encounter.great_spyre_approach",
+      "optional_ally_seats": 3,
+      "order": 7,
+      "party_format": "1v4",
+      "recommended_level": 46,
+      "region_key": "region.dragonspyre.great_spyre",
+      "summary_key": "encounter.great_spyre_approach.summary",
+      "unlock_requires": [
+        "labyrinth"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 12000,
+      "boss_school": "fire",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 12,
+          "hp": 12000,
+          "name": "Crown of Fire",
+          "resist_pct": {
+            "fire": 75
+          },
+          "school": "fire",
+          "seat": 0,
+          "spell_ids": [
+            2,
+            22,
+            33,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_fire_lv47"
+        ],
+        "gold": 329,
+        "spell_ids": [],
+        "xp": 846
+      },
+      "id": "crown_of_fire",
+      "name_key": "encounter.crown_of_fire",
+      "optional_ally_seats": 3,
+      "order": 8,
+      "party_format": "1v1",
+      "recommended_level": 47,
+      "region_key": "region.dragonspyre.crown_of_fire",
+      "summary_key": "encounter.crown_of_fire.summary",
+      "unlock_requires": [
+        "great_spyre_approach"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 12200,
+      "boss_school": "storm",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 12,
+          "hp": 12200,
+          "name": "Final Approach",
+          "resist_pct": {
+            "storm": 75
+          },
+          "school": "storm",
+          "seat": 0,
+          "spell_ids": [
+            11,
+            172,
+            69,
+            94
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 30
+          }
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 15,
+          "hp": 6340,
+          "name": "Final Approach Guard 1",
+          "resist_pct": {
+            "myth": 40
+          },
+          "school": "myth",
+          "seat": 1,
+          "spell_ids": [
+            21,
+            1,
+            171,
+            76
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_storm_lv48"
+        ],
+        "gold": 336,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 864
+      },
+      "id": "final_approach",
+      "name_key": "encounter.final_approach",
+      "optional_ally_seats": 3,
+      "order": 9,
+      "party_format": "1v2",
+      "recommended_level": 48,
+      "region_key": "region.dragonspyre.great_spyre",
+      "summary_key": "encounter.final_approach.summary",
+      "unlock_requires": [
+        "crown_of_fire"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 12500,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 12,
+          "hp": 12500,
+          "name": "Malistaire's Guardians",
+          "resist_pct": {
+            "death": 75
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            168,
+            167,
+            169,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_death_lv49"
+        ],
+        "gold": 343,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 882
+      },
+      "id": "malistaire_guardians",
+      "name_key": "encounter.malistaire_guardians",
+      "optional_ally_seats": 3,
+      "order": 10,
+      "party_format": "1v1",
+      "recommended_level": 49,
+      "region_key": "region.dragonspyre.great_spyre",
+      "summary_key": "encounter.malistaire_guardians.summary",
+      "unlock_requires": [
+        "final_approach"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 12800,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 12,
+          "hp": 12800,
+          "name": "Great Spyre Inner Sanctum",
+          "resist_pct": {
+            "death": 75
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            168,
+            167,
+            169,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 15,
+          "hp": 6660,
+          "name": "Great Spyre Inner Sanctum Guard 1",
+          "resist_pct": {
+            "death": 40
+          },
+          "school": "death",
+          "seat": 1,
+          "spell_ids": [
+            168,
+            167,
+            169,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 18,
+          "hp": 6140,
+          "name": "Great Spyre Inner Sanctum Guard 2",
+          "resist_pct": {
+            "balance": 40
+          },
+          "school": "balance",
+          "seat": 2,
+          "spell_ids": [
+            20,
+            74,
+            66,
+            93
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_death_lv49"
+        ],
+        "gold": 343,
+        "spell_ids": [],
+        "xp": 882
+      },
+      "id": "malistaire_inner",
+      "name_key": "encounter.malistaire_inner",
+      "optional_ally_seats": 3,
+      "order": 11,
+      "party_format": "1v3",
+      "recommended_level": 49,
+      "region_key": "region.dragonspyre.great_spyre",
+      "summary_key": "encounter.malistaire_inner.summary",
+      "unlock_requires": [
+        "malistaire_guardians"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 10000,
+      "boss_school": "death",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 12,
+          "hp": 10000,
+          "name": "Malistaire the Undying",
+          "resist_pct": {
+            "death": 80
+          },
+          "school": "death",
+          "seat": 0,
+          "spell_ids": [
+            168,
+            167,
+            169,
+            88
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "life": 30
+          }
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 15,
+          "hp": 1800,
+          "name": "Malistaire the Undying Guard 1",
+          "resist_pct": {
+            "balance": 40
+          },
+          "school": "balance",
+          "seat": 1,
+          "spell_ids": [
+            20,
+            74,
+            66,
+            93
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 18,
+          "hp": 1600,
+          "name": "Malistaire the Undying Guard 2",
+          "resist_pct": {
+            "fire": 40
+          },
+          "school": "fire",
+          "seat": 2,
+          "spell_ids": [
+            2,
+            22,
+            33,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 30
+          }
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 21,
+          "hp": 1600,
+          "name": "Malistaire the Undying Guard 3",
+          "resist_pct": {
+            "ice": 40
+          },
+          "school": "ice",
+          "seat": 3,
+          "spell_ids": [
+            44,
+            41,
+            25,
+            96
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_death_lv50"
+        ],
+        "gold": 350,
+        "spell_ids": [
+          190,
+          194
+        ],
+        "xp": 900
+      },
+      "id": "malistaire",
+      "name_key": "encounter.malistaire",
+      "optional_ally_seats": 3,
+      "order": 12,
+      "party_format": "1v4",
+      "recommended_level": 50,
+      "region_key": "region.dragonspyre.great_spyre",
+      "summary_key": "encounter.malistaire.summary",
+      "unlock_requires": [
+        "malistaire_inner"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 13000,
+      "boss_school": "fire",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 12,
+          "hp": 13000,
+          "name": "Dragonspyre Challenge",
+          "resist_pct": {
+            "fire": 75
+          },
+          "school": "fire",
+          "seat": 0,
+          "spell_ids": [
+            2,
+            22,
+            33,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 30
+          }
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 15,
+          "hp": 6760,
+          "name": "Dragonspyre Challenge Guard 1",
+          "resist_pct": {
+            "fire": 40
+          },
+          "school": "fire",
+          "seat": 1,
+          "spell_ids": [
+            2,
+            22,
+            33,
+            84
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "ice": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_fire_lv50"
+        ],
+        "gold": 350,
+        "spell_ids": [
+          189,
+          195
+        ],
+        "xp": 900
+      },
+      "id": "dragonspyre_trial",
+      "name_key": "encounter.dragonspyre_trial",
+      "optional_ally_seats": 3,
+      "order": 13,
+      "party_format": "1v2",
+      "recommended_level": 50,
+      "region_key": "region.dragonspyre.great_spyre",
+      "summary_key": "encounter.dragonspyre_trial.summary",
+      "unlock_requires": [
+        "malistaire"
+      ],
+      "world_id": "dragonspyre"
+    },
+    {
+      "boss_hp": 13200,
+      "boss_school": "balance",
+      "classic_no_cheats": true,
+      "enemies": [
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 12,
+          "hp": 13200,
+          "name": "Dragonspyre Epilogue",
+          "resist_pct": {
+            "balance": 55
+          },
+          "school": "balance",
+          "seat": 0,
+          "spell_ids": [
+            20,
+            74,
+            66,
+            93
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {}
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 15,
+          "hp": 6860,
+          "name": "Dragonspyre Epilogue Guard 1",
+          "resist_pct": {
+            "ice": 40
+          },
+          "school": "ice",
+          "seat": 1,
+          "spell_ids": [
+            44,
+            41,
+            25,
+            96
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "fire": 30
+          }
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 18,
+          "hp": 6340,
+          "name": "Dragonspyre Epilogue Guard 2",
+          "resist_pct": {
+            "storm": 40
+          },
+          "school": "storm",
+          "seat": 2,
+          "spell_ids": [
+            11,
+            172,
+            69,
+            94
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "myth": 30
+          }
+        },
+        {
+          "ai_difficulty": "grandmaster",
+          "gold_drop_rate_pct": 21,
+          "hp": 5810,
+          "name": "Dragonspyre Epilogue Guard 3",
+          "resist_pct": {
+            "myth": 40
+          },
+          "school": "myth",
+          "seat": 3,
+          "spell_ids": [
+            21,
+            1,
+            171,
+            76
+          ],
+          "starting_power_pips": 1,
+          "starting_white_pips": 1,
+          "weakness_pct": {
+            "storm": 30
+          }
+        }
+      ],
+      "first_clear_rewards": {
+        "gear_ids": [
+          "gear_dragonspyre_balance_lv50"
+        ],
+        "gold": 350,
+        "spell_ids": [],
+        "xp": 900
+      },
+      "id": "dragonspyre_epilogue",
+      "name_key": "encounter.dragonspyre_epilogue",
+      "optional_ally_seats": 3,
+      "order": 14,
+      "party_format": "1v4",
+      "recommended_level": 50,
+      "region_key": "region.dragonspyre.basilica",
+      "summary_key": "encounter.dragonspyre_epilogue.summary",
+      "unlock_requires": [
+        "dragonspyre_trial"
+      ],
+      "world_id": "dragonspyre"
+    }
+  ],
+  "schema_version": 1,
+  "tc_shops": [
+    {
+      "id": "tc_shop_wizard_city",
+      "name_key": "tc_shop.wizard_city",
+      "spell_ids": [
+        189,
+        190,
+        191,
+        194,
+        195
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "id": "tc_shop_krokotopia",
+      "name_key": "tc_shop.krokotopia",
+      "spell_ids": [
+        189,
+        190,
+        191,
+        194,
+        195
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "id": "tc_shop_marleybone",
+      "name_key": "tc_shop.marleybone",
+      "spell_ids": [
+        189,
+        190,
+        191,
+        194,
+        195
+      ],
+      "world_id": "marleybone"
+    },
+    {
+      "id": "tc_shop_mooshu",
+      "name_key": "tc_shop.mooshu",
+      "spell_ids": [
+        189,
+        190,
+        191,
+        194,
+        195
+      ],
+      "world_id": "mooshu"
+    },
+    {
+      "id": "tc_shop_dragonspyre",
+      "name_key": "tc_shop.dragonspyre",
+      "spell_ids": [
+        189,
+        190,
+        191,
+        194,
+        195
+      ],
+      "world_id": "dragonspyre"
+    }
+  ],
+  "trainers": [
+    {
+      "id": "trainer_fire",
+      "name_key": "trainer.fire",
+      "spells": [
+        162,
+        116
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "id": "trainer_ice",
+      "name_key": "trainer.ice",
+      "spells": [
+        156,
+        111
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "id": "trainer_storm",
+      "name_key": "trainer.storm",
+      "spells": [
+        172,
+        99
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "id": "trainer_myth",
+      "name_key": "trainer.myth",
+      "spells": [
+        171,
+        106
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "id": "trainer_life",
+      "name_key": "trainer.life",
+      "spells": [
+        163,
+        108
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "id": "trainer_death",
+      "name_key": "trainer.death",
+      "spells": [
+        170,
+        123
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "id": "trainer_balance",
+      "name_key": "trainer.balance",
+      "spells": [
+        174,
+        174
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "id": "trainer_niles",
+      "name_key": "trainer.niles",
+      "spells": [
+        86,
+        120,
+        70,
+        101
+      ],
+      "world_id": "krokotopia"
+    },
+    {
+      "id": "trainer_mildred",
+      "name_key": "trainer.mildred",
+      "spells": [
+        173,
+        72,
+        77,
+        87,
+        67,
+        85,
+        140,
+        174
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "id": "trainer_sabrina",
+      "name_key": "trainer.sabrina",
+      "spells": [
+        97,
+        95,
+        114,
+        122,
+        110,
+        173
+      ],
+      "world_id": "wizard_city"
+    },
+    {
+      "id": "trainer_diego",
+      "name_key": "trainer.diego",
+      "spells": [
+        98
+      ],
+      "world_id": "wizard_city"
+    }
+  ],
+  "worlds": [
+    {
+      "anchor_x": 22,
+      "anchor_y": 25,
+      "id": "wizard_city",
+      "level_max": 12,
+      "level_min": 1,
+      "name_key": "world.wizard_city",
+      "order": 1
+    },
+    {
+      "anchor_x": 54,
+      "anchor_y": 61,
+      "id": "krokotopia",
+      "level_max": 22,
+      "level_min": 12,
+      "name_key": "world.krokotopia",
+      "order": 2
+    },
+    {
+      "anchor_x": 83,
+      "anchor_y": 27,
+      "id": "marleybone",
+      "level_max": 32,
+      "level_min": 22,
+      "name_key": "world.marleybone",
+      "order": 3
+    },
+    {
+      "anchor_x": 114,
+      "anchor_y": 57,
+      "id": "mooshu",
+      "level_max": 42,
+      "level_min": 32,
+      "name_key": "world.mooshu",
+      "order": 4
+    },
+    {
+      "anchor_x": 140,
+      "anchor_y": 24,
+      "id": "dragonspyre",
+      "level_max": 50,
+      "level_min": 42,
+      "name_key": "world.dragonspyre",
+      "order": 5
+    }
+  ]
+}

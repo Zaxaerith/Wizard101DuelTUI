@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+[package]
+name = "wdt-tui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "wdt"
+path = "src/main.rs"
+
+[dependencies]
+crossterm.workspace = true
+ratatui.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+unicode-width.workspace = true
+wdt-ai = { path = "../wdt-ai" }
+wdt-core = { path = "../wdt-core" }
+wdt-model = { path = "../wdt-model" }
+
+[target.'cfg(windows)'.dependencies]
+gilrs = { version = "0.11", default-features = false, features = ["xinput"] }
+
+[target.'cfg(not(windows))'.dependencies]
+gilrs = "0.11"

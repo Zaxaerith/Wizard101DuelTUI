@@ -1,0 +1,225 @@
+# SPDX-License-Identifier: GPL-3.0-only
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Existing version tag to publish (for example v1.0.0)
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  gates:
+    name: Pre-release Gates
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Python data, sprite, and compliance gates
+        run: |
+          python tools/validate_data.py
+          python tools/sync_manifest.py --check
+          python tools/sprite_qa.py --check
+          python tools/public_source_check.py --check-dmca-strip
+
+  package:
+    name: Package (${{ matrix.target_name }})
+    needs: gates
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            target_name: linux-x86_64
+            exe_suffix: ""
+            archive_ext: tar.gz
+          - os: macos-latest
+            target_name: macos-aarch64
+            exe_suffix: ""
+            archive_ext: tar.gz
+          - os: windows-latest
+            target_name: windows-x86_64
+            exe_suffix: ".exe"
+            archive_ext: zip
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Linux gamepad system libraries
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pkg-config libudev-dev
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: ${{ matrix.target_name }}
+
+      - name: Check formatting and clippy
+        run: |
+          cargo fmt --all -- --check
+          cargo clippy --workspace --all-targets --locked -- -D warnings
+
+      - name: Run workspace tests
+        run: cargo test --workspace --locked
+
+      - name: Build release binaries
+        run: cargo build --release --workspace --locked
+
+      - name: Smoke test release binaries and WDI v1 engine
+        shell: bash
+        run: |
+          set -euo pipefail
+          game="target/release/wdt${{ matrix.exe_suffix }}"
+          engine="target/release/wdt-engine${{ matrix.exe_suffix }}"
+          "$game" --version
+          "$game" --help
+          "$engine" --version
+          python tools/sample_wdi_bot.py "$engine"
+
+      - name: Package archive (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $stage = "dist/wdt-${{ matrix.target_name }}"
+          New-Item -ItemType Directory -Force -Path $stage | Out-Null
+          Copy-Item "target/release/wdt${{ matrix.exe_suffix }}" "$stage/"
+          Copy-Item "target/release/wdt-engine${{ matrix.exe_suffix }}" "$stage/"
+          Copy-Item "LICENSE", "NOTICE", "README.md", "CHANGELOG.md" "$stage/"
+          Compress-Archive -Path "$stage/*" -DestinationPath "dist/wdt-${{ matrix.target_name }}.zip" -Force
+
+      - name: Package archive (Unix)
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          set -euo pipefail
+          stage="dist/wdt-${{ matrix.target_name }}"
+          mkdir -p "$stage"
+          cp "target/release/wdt${{ matrix.exe_suffix }}" "target/release/wdt-engine${{ matrix.exe_suffix }}" LICENSE NOTICE README.md CHANGELOG.md "$stage/"
+          tar -czf "dist/wdt-${{ matrix.target_name }}.tar.gz" -C dist "wdt-${{ matrix.target_name }}"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wdt-${{ matrix.target_name }}
+          path: dist/wdt-${{ matrix.target_name }}.${{ matrix.archive_ext }}
+          if-no-files-found: error
+
+  publish:
+    name: Publish GitHub Release
+    if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.release_tag != '')
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/download-artifact@v4
+        with:
+          path: release-assets
+          merge-multiple: true
+
+      - name: Verify release tag, archives, and generate SHA256SUMS.txt
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag || github.ref_name }}
+        run: |
+          python - <<'PY'
+          import hashlib
+          import os
+          import pathlib
+          import tomllib
+
+          tag = os.environ["RELEASE_TAG"]
+          if not tag.startswith("v"):
+              raise SystemExit(f"Release tag must begin with 'v': {tag}")
+          with open("Cargo.toml", "rb") as manifest:
+              version = tomllib.load(manifest)["workspace"]["package"]["version"]
+          if tag[1:] != version:
+              raise SystemExit(f"Tag {tag} does not match workspace version {version}")
+
+          expected = {
+              "wdt-linux-x86_64.tar.gz",
+              "wdt-macos-aarch64.tar.gz",
+              "wdt-windows-x86_64.zip",
+          }
+          asset_dir = pathlib.Path("release-assets")
+          actual = {p.name for p in asset_dir.iterdir() if p.is_file()}
+          if actual != expected:
+              raise SystemExit(f"Release asset mismatch: missing={expected - actual}, extra={actual - expected}")
+
+          lines = []
+          for name in sorted(expected):
+              digest = hashlib.sha256((asset_dir / name).read_bytes()).hexdigest()
+              lines.append(f"{digest}  {name}")
+          (asset_dir / "SHA256SUMS.txt").write_text("\n".join(lines) + "\n", encoding="ascii")
+          PY
+
+      - name: Generate release notes from CHANGELOG.md
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag || github.ref_name }}
+        run: |
+          python - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          tag = os.environ["RELEASE_TAG"]
+          version = tag[1:] if tag.startswith("v") else tag
+          changelog = Path("CHANGELOG.md").read_text(encoding="utf-8")
+          headings = list(re.finditer(r"(?m)^## \[([^\]]+)\]\s+[—-]\s*(.+)$", changelog))
+          current = next(
+              (idx for idx, match in enumerate(headings) if match.group(1) == version),
+              None,
+          )
+          if current is None:
+              raise SystemExit(f"CHANGELOG.md has no exact version section for {tag}")
+          heading = headings[current]
+          end = headings[current + 1].start() if current + 1 < len(headings) else len(changelog)
+          entries = changelog[heading.end():end].strip()
+          if not entries:
+              raise SystemExit(f"CHANGELOG.md version section for {tag} is empty")
+
+          notes = (
+              f"# Wizard101 Duel TUI {tag}\n\n"
+              f"{entries}\n\n"
+              "## Downloads\n\n"
+              "| Platform | Archive |\n"
+              "| --- | --- |\n"
+              "| Linux x86_64 | `wdt-linux-x86_64.tar.gz` |\n"
+              "| macOS ARM64 | `wdt-macos-aarch64.tar.gz` |\n"
+              "| Windows x86_64 | `wdt-windows-x86_64.zip` |\n\n"
+              "Verify archive integrity against `SHA256SUMS.txt`.\n"
+          )
+          Path("release-notes.md").write_text(notes, encoding="utf-8")
+          PY
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.release_tag || github.ref_name }}
+          body_path: release-notes.md
+          files: release-assets/*
+          fail_on_unmatched_files: true

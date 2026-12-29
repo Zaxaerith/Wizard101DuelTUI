@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "lessons": [
+    {
+      "description_key": "tutorial.pips_fizzle.description",
+      "drills": [
+        {
+          "objective": "compare_white_power_pips",
+          "success_key": "tutorial.drill.white_power.success",
+          "instruction_key": "tutorial.drill.white_power.instruction",
+          "id": "white_power"
+        },
+        {
+          "objective": "recognize_fizzle_refund",
+          "success_key": "tutorial.drill.fizzle.success",
+          "instruction_key": "tutorial.drill.fizzle.instruction",
+          "id": "fizzle"
+        },
+        {
+          "objective": "pay_school_cost",
+          "success_key": "tutorial.drill.school_cost.success",
+          "instruction_key": "tutorial.drill.school_cost.instruction",
+          "id": "school_cost"
+        }
+      ],
+      "id": "pips_fizzle",
+      "title_key": "tutorial.pips_fizzle.title",
+      "drill_ids": [
+        "white_power",
+        "fizzle",
+        "school_cost"
+      ]
+    },
+    {
+      "description_key": "tutorial.lifo_prism.description",
+      "drills": [
+        {
+          "objective": "order_prism_traps",
+          "success_key": "tutorial.drill.prism_sandwich.success",
+          "instruction_key": "tutorial.drill.prism_sandwich.instruction",
+          "id": "prism_sandwich"
+        },
+        {
+          "objective": "bypass_school_shield",
+          "success_key": "tutorial.drill.prism_bypass.success",
+          "instruction_key": "tutorial.drill.prism_bypass.instruction",
+          "id": "prism_bypass"
+        },
+        {
+          "objective": "resolve_double_prism",
+          "success_key": "tutorial.drill.double_prism.success",
+          "instruction_key": "tutorial.drill.double_prism.instruction",
+          "id": "double_prism"
+        },
+        {
+          "objective": "trace_lifo_wards",
+          "success_key": "tutorial.drill.ward_order.success",
+          "instruction_key": "tutorial.drill.ward_order.instruction",
+          "id": "ward_order"
+        }
+      ],
+      "id": "lifo_prism",
+      "title_key": "tutorial.lifo_prism.title",
+      "drill_ids": [
+        "prism_sandwich",
+        "prism_bypass",
+        "double_prism",
+        "ward_order"
+      ]
+    },
+    {
+      "description_key": "tutorial.damage_types.description",
+      "drills": [
+        {
+          "objective": "break_tower_with_dot",
+          "success_key": "tutorial.drill.dot_first_hit.success",
+          "instruction_key": "tutorial.drill.dot_first_hit.instruction",
+          "id": "dot_first_hit"
+        },
+        {
+          "objective": "drain_through_absorb",
+          "success_key": "tutorial.drill.drain_absorb.success",
+          "instruction_key": "tutorial.drill.drain_absorb.instruction",
+          "id": "drain_absorb"
+        },
+        {
+          "objective": "resolve_multi_hit",
+          "success_key": "tutorial.drill.multi_hit.success",
+          "instruction_key": "tutorial.drill.multi_hit.instruction",
+          "id": "multi_hit"
+        }
+      ],
+      "id": "damage_types",
+      "title_key": "tutorial.damage_types.title",
+      "drill_ids": [
+        "dot_first_hit",
+        "drain_absorb",
+        "multi_hit"
+      ]
+    },
+    {
+      "description_key": "tutorial.defense_tools.description",
+      "drills": [
+        {
+          "objective": "place_feint",
+          "success_key": "tutorial.drill.feint_double_trap.success",
+          "instruction_key": "tutorial.drill.feint_double_trap.instruction",
+          "id": "feint_double_trap"
+        },
+        {
+          "objective": "bait_dispel_with_wand",
+          "success_key": "tutorial.drill.dispel_safe_wand.success",
+          "instruction_key": "tutorial.drill.dispel_safe_wand.instruction",
+          "id": "dispel_safe_wand"
+        },
+        {
+          "objective": "block_stun_and_reshuffle",
+          "success_key": "tutorial.drill.stun_block_reshuffle.success",
+          "instruction_key": "tutorial.drill.stun_block_reshuffle.instruction",
+          "id": "stun_block_reshuffle"
+        }
+      ],
+      "id": "defense_tools",
+      "title_key": "tutorial.defense_tools.title",
+      "drill_ids": [
+        "feint_double_trap",
+        "dispel_safe_wand",
+        "stun_block_reshuffle"
+      ]
+    },
+    {
+      "description_key": "tutorial.tc_teamwork.description",
+      "drills": [
+        {
+          "objective": "draw_tc_after_discard",
+          "success_key": "tutorial.drill.draw_tc.success",
+          "instruction_key": "tutorial.drill.draw_tc.instruction",
+          "id": "draw_tc"
+        },
+        {
+          "objective": "assign_four_seat_roles",
+          "success_key": "tutorial.drill.four_seat_roles.success",
+          "instruction_key": "tutorial.drill.four_seat_roles.instruction",
+          "id": "four_seat_roles"
+        },
+        {
+          "objective": "coordinate_team_finisher",
+          "success_key": "tutorial.drill.team_finisher.success",
+          "instruction_key": "tutorial.drill.team_finisher.instruction",
+          "id": "team_finisher"
+        }
+      ],
+      "id": "tc_teamwork",
+      "title_key": "tutorial.tc_teamwork.title",
+      "drill_ids": [
+        "draw_tc",
+        "four_seat_roles",
+        "team_finisher"
+      ]
+    }
+  ]
+}

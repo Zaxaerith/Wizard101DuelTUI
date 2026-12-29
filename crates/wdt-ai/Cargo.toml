@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+[package]
+name = "wdt-ai"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "wdt-engine"
+path = "src/bin/wdt_engine.rs"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+wdt-core = { path = "../wdt-core" }
+wdt-model = { path = "../wdt-model" }

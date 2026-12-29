@@ -1,0 +1,1410 @@
+{
+  "puzzles": [
+    {
+      "description_key": "puzzle.seven_pip_school.hint",
+      "difficulty": "apprentice",
+      "title_key": "puzzle.seven_pip_school.title",
+      "max_rounds": 2,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 700,
+            "max_hp": 700,
+            "school": "myth"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            171,
+            40
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 3,
+          "school": "myth",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            171,
+            40
+          ]
+        },
+        "seed": 91001
+      },
+      "solution_spell_ids": [
+        171
+      ],
+      "seed": 91001,
+      "id": "seven_pip_school"
+    },
+    {
+      "description_key": "puzzle.cross_school_savings.hint",
+      "difficulty": "apprentice",
+      "title_key": "puzzle.cross_school_savings.title",
+      "max_rounds": 2,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 300,
+            "max_hp": 300,
+            "school": "ice"
+          },
+          {
+            "seat": 1,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 300,
+            "max_hp": 300,
+            "school": "ice"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            2,
+            21
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 2,
+          "school": "fire",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            2,
+            21
+          ]
+        },
+        "seed": 91002
+      },
+      "solution_spell_ids": [
+        2
+      ],
+      "seed": 91002,
+      "id": "cross_school_savings"
+    },
+    {
+      "description_key": "puzzle.double_trap_prism_sandwich.hint",
+      "difficulty": "apprentice",
+      "title_key": "puzzle.double_trap_prism_sandwich.title",
+      "max_rounds": 3,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [
+            {
+              "spell_id": 111,
+              "school": "ice",
+              "value_bp": 3000,
+              "kind": "trap"
+            }
+          ],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {
+              "fire": 50,
+              "ice": -25
+            },
+            "wards": [],
+            "hp": 495,
+            "max_hp": 495,
+            "school": "fire"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            152,
+            116,
+            3
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 1,
+          "school": "fire",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            152,
+            116,
+            3
+          ]
+        },
+        "seed": 91003
+      },
+      "solution_spell_ids": [
+        152,
+        116,
+        3
+      ],
+      "seed": 91003,
+      "id": "double_trap_prism_sandwich"
+    },
+    {
+      "description_key": "puzzle.late_prism_bypass.hint",
+      "difficulty": "apprentice",
+      "title_key": "puzzle.late_prism_bypass.title",
+      "max_rounds": 3,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [
+            {
+              "spell_id": 117,
+              "school": "fire",
+              "value_bp": -8000,
+              "kind": "shield"
+            }
+          ],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 620,
+            "max_hp": 620,
+            "school": "fire"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 0,
+          "deck_spell_ids": [
+            152,
+            22
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 3,
+          "school": "fire",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            152,
+            22
+          ]
+        },
+        "seed": 91004
+      },
+      "solution_spell_ids": [
+        152,
+        22
+      ],
+      "seed": 91004,
+      "id": "late_prism_bypass"
+    },
+    {
+      "description_key": "puzzle.dot_breaks_tower.hint",
+      "difficulty": "apprentice",
+      "title_key": "puzzle.dot_breaks_tower.title",
+      "max_rounds": 2,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [
+            {
+              "spell_id": 96,
+              "school": "universal",
+              "value_bp": -5000,
+              "kind": "shield"
+            }
+          ],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 120,
+            "max_hp": 120,
+            "over_time": [
+              {
+                "remaining_rounds": 1,
+                "amount_per_tick": 80,
+                "school": "fire",
+                "applied_round": 0
+              }
+            ],
+            "school": "ice"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            34,
+            260
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 0,
+          "school": "fire",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            34,
+            260
+          ]
+        },
+        "seed": 91005
+      },
+      "solution_spell_ids": [
+        34
+      ],
+      "seed": 91005,
+      "id": "dot_breaks_tower"
+    },
+    {
+      "description_key": "puzzle.minotaur_breaks_ward.hint",
+      "difficulty": "initiate",
+      "title_key": "puzzle.minotaur_breaks_ward.title",
+      "max_rounds": 2,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [
+            {
+              "spell_id": 107,
+              "school": "myth",
+              "value_bp": -8000,
+              "kind": "shield"
+            }
+          ],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 450,
+            "max_hp": 450,
+            "school": "myth"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            1,
+            40
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 2,
+          "school": "myth",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            1,
+            40
+          ]
+        },
+        "seed": 91006
+      },
+      "solution_spell_ids": [
+        1
+      ],
+      "seed": 91006,
+      "id": "minotaur_breaks_ward"
+    },
+    {
+      "description_key": "puzzle.orthrus_breaks_ward.hint",
+      "difficulty": "initiate",
+      "title_key": "puzzle.orthrus_breaks_ward.title",
+      "max_rounds": 2,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [
+            {
+              "spell_id": 96,
+              "school": "universal",
+              "value_bp": -5000,
+              "kind": "shield"
+            }
+          ],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 670,
+            "max_hp": 670,
+            "school": "myth"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            171,
+            1
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 3,
+          "school": "myth",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            171,
+            1
+          ]
+        },
+        "seed": 91007
+      },
+      "solution_spell_ids": [
+        171
+      ],
+      "seed": 91007,
+      "id": "orthrus_breaks_ward"
+    },
+    {
+      "description_key": "puzzle.hydra_three_schools.hint",
+      "difficulty": "initiate",
+      "title_key": "puzzle.hydra_three_schools.title",
+      "max_rounds": 2,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [],
+          "player_charms": [
+            {
+              "spell_id": 84,
+              "school": "fire",
+              "value_bp": 3500,
+              "kind": "charm"
+            },
+            {
+              "spell_id": 81,
+              "school": "ice",
+              "value_bp": 4000,
+              "kind": "charm"
+            },
+            {
+              "spell_id": 69,
+              "school": "storm",
+              "value_bp": 3000,
+              "kind": "charm"
+            }
+          ]
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 750,
+            "max_hp": 750,
+            "school": "fire"
+          },
+          {
+            "seat": 1,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 750,
+            "max_hp": 750,
+            "school": "ice"
+          },
+          {
+            "seat": 2,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 750,
+            "max_hp": 750,
+            "school": "storm"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 0,
+          "deck_spell_ids": [
+            20,
+            5
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 3,
+          "school": "balance",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            20,
+            5
+          ]
+        },
+        "seed": 91008
+      },
+      "solution_spell_ids": [
+        20
+      ],
+      "seed": 91008,
+      "id": "hydra_three_schools"
+    },
+    {
+      "description_key": "puzzle.drain_through_absorb.hint",
+      "difficulty": "initiate",
+      "title_key": "puzzle.drain_through_absorb.title",
+      "max_rounds": 2,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "absorb": 400,
+            "hp": 400,
+            "max_hp": 400,
+            "school": "life"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            169,
+            45
+          ],
+          "accuracy_bonus": 30,
+          "hp": 300,
+          "max_hp": 1000,
+          "power_pips": 3,
+          "school": "death",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            169,
+            45
+          ]
+        },
+        "seed": 91009
+      },
+      "solution_spell_ids": [
+        169
+      ],
+      "seed": 91009,
+      "id": "drain_through_absorb"
+    },
+    {
+      "description_key": "puzzle.wand_baits_dispel.hint",
+      "difficulty": "initiate",
+      "title_key": "puzzle.wand_baits_dispel.title",
+      "max_rounds": 3,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [],
+          "player_charms": [
+            {
+              "spell_id": 72,
+              "school": "fire",
+              "value_bp": 0,
+              "kind": "dispel"
+            }
+          ]
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 600,
+            "max_hp": 600,
+            "school": "ice"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 0,
+          "deck_spell_ids": [
+            260,
+            22
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 3,
+          "school": "fire",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            260,
+            22
+          ]
+        },
+        "seed": 91010
+      },
+      "solution_spell_ids": [
+        260,
+        22
+      ],
+      "seed": 91010,
+      "id": "wand_baits_dispel"
+    },
+    {
+      "description_key": "puzzle.stun_block_frost_giant.hint",
+      "difficulty": "adept",
+      "title_key": "puzzle.stun_block_frost_giant.title",
+      "max_rounds": 3,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "spell_ids": [
+              25
+            ],
+            "resist_pct": {},
+            "wards": [],
+            "hp": 650,
+            "max_hp": 650,
+            "power_pips": 4,
+            "school": "ice"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 0,
+          "deck_spell_ids": [
+            81,
+            25
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 3,
+          "school": "ice",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            81,
+            25
+          ],
+          "stun_block_charges": 2
+        },
+        "seed": 91011
+      },
+      "solution_spell_ids": [
+        81,
+        25
+      ],
+      "seed": 91011,
+      "id": "stun_block_frost_giant"
+    },
+    {
+      "description_key": "puzzle.stun_block_storm_lord.hint",
+      "difficulty": "adept",
+      "title_key": "puzzle.stun_block_storm_lord.title",
+      "max_rounds": 3,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "spell_ids": [
+              172
+            ],
+            "resist_pct": {},
+            "wards": [],
+            "hp": 880,
+            "max_hp": 880,
+            "power_pips": 4,
+            "school": "storm"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 0,
+          "deck_spell_ids": [
+            69,
+            172
+          ],
+          "accuracy_bonus": 30,
+          "hp": 950,
+          "max_hp": 1000,
+          "power_pips": 3,
+          "school": "storm",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            69,
+            172
+          ],
+          "stun_block_charges": 2
+        },
+        "seed": 91012
+      },
+      "solution_spell_ids": [
+        69,
+        172
+      ],
+      "seed": 91012,
+      "id": "stun_block_storm_lord"
+    },
+    {
+      "description_key": "puzzle.four_on_four_feint_setup.hint",
+      "difficulty": "adept",
+      "title_key": "puzzle.four_on_four_feint_setup.title",
+      "max_rounds": 4,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 1500,
+            "max_hp": 1500,
+            "school": "death"
+          },
+          {
+            "seat": 1,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 880,
+            "max_hp": 880,
+            "school": "death"
+          },
+          {
+            "seat": 2,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 880,
+            "max_hp": 880,
+            "school": "death"
+          },
+          {
+            "seat": 3,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 880,
+            "max_hp": 880,
+            "school": "death"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            118,
+            69,
+            172
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 3,
+          "school": "storm",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            118,
+            69,
+            172
+          ],
+          "team_seats": 4
+        },
+        "seed": 91013
+      },
+      "solution_spell_ids": [
+        118,
+        69,
+        172
+      ],
+      "seed": 91013,
+      "id": "four_on_four_feint_setup"
+    },
+    {
+      "description_key": "puzzle.discard_draw_tc.hint",
+      "difficulty": "adept",
+      "title_key": "puzzle.discard_draw_tc.title",
+      "max_rounds": 3,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 1200,
+            "max_hp": 1200,
+            "school": "storm"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            189,
+            118,
+            172
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 3,
+          "school": "storm",
+          "sideboard_spell_ids": [
+            189,
+            194
+          ],
+          "hand_spell_ids": [
+            189,
+            118,
+            172
+          ]
+        },
+        "seed": 91014
+      },
+      "solution_spell_ids": [
+        189,
+        172
+      ],
+      "seed": 91014,
+      "id": "discard_draw_tc"
+    },
+    {
+      "description_key": "puzzle.reshuffle_malistaire.hint",
+      "difficulty": "adept",
+      "title_key": "puzzle.reshuffle_malistaire.title",
+      "max_rounds": 4,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 470,
+            "max_hp": 470,
+            "school": "life"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            9,
+            173
+          ],
+          "accuracy_bonus": 30,
+          "power_pip_chance": 100,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 6,
+          "school": "life",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            9,
+            173
+          ]
+        },
+        "seed": 91015
+      },
+      "solution_spell_ids": [
+        9,
+        173,
+        9
+      ],
+      "seed": 91015,
+      "id": "reshuffle_malistaire"
+    },
+    {
+      "description_key": "puzzle.prism_dual_ward_order.hint",
+      "difficulty": "grandmaster",
+      "title_key": "puzzle.prism_dual_ward_order.title",
+      "max_rounds": 4,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [
+            {
+              "spell_id": 117,
+              "school": "fire",
+              "value_bp": -8000,
+              "kind": "shield"
+            }
+          ],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {
+              "fire": 80,
+              "ice": -25
+            },
+            "wards": [],
+            "hp": 380,
+            "max_hp": 380,
+            "school": "fire"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            152,
+            116,
+            3
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 1,
+          "school": "fire",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            152,
+            116,
+            3
+          ]
+        },
+        "seed": 91016
+      },
+      "solution_spell_ids": [
+        152,
+        116,
+        3
+      ],
+      "seed": 91016,
+      "id": "prism_dual_ward_order"
+    },
+    {
+      "description_key": "puzzle.school_shield_and_prism.hint",
+      "difficulty": "grandmaster",
+      "title_key": "puzzle.school_shield_and_prism.title",
+      "max_rounds": 3,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [
+            {
+              "spell_id": 107,
+              "school": "myth",
+              "value_bp": -8000,
+              "kind": "shield"
+            }
+          ],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {
+              "storm": -20,
+              "myth": 80
+            },
+            "wards": [],
+            "hp": 315,
+            "max_hp": 315,
+            "school": "myth"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            141,
+            40
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 1,
+          "school": "myth",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            141,
+            40
+          ]
+        },
+        "seed": 91017
+      },
+      "solution_spell_ids": [
+        141,
+        40
+      ],
+      "seed": 91017,
+      "id": "school_shield_and_prism"
+    },
+    {
+      "description_key": "puzzle.minotaur_feint_layers.hint",
+      "difficulty": "grandmaster",
+      "title_key": "puzzle.minotaur_feint_layers.title",
+      "max_rounds": 3,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [
+            {
+              "spell_id": 107,
+              "school": "myth",
+              "value_bp": -8000,
+              "kind": "shield"
+            }
+          ],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 600,
+            "max_hp": 600,
+            "school": "myth"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            76,
+            118,
+            1
+          ],
+          "accuracy_bonus": 30,
+          "hp": 850,
+          "max_hp": 1000,
+          "power_pips": 2,
+          "school": "myth",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            76,
+            118,
+            1
+          ]
+        },
+        "seed": 91018
+      },
+      "solution_spell_ids": [
+        76,
+        1
+      ],
+      "seed": 91018,
+      "id": "minotaur_feint_layers"
+    },
+    {
+      "description_key": "puzzle.team_stun_and_finish.hint",
+      "difficulty": "grandmaster",
+      "title_key": "puzzle.team_stun_and_finish.title",
+      "max_rounds": 3,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "spell_ids": [
+              25
+            ],
+            "resist_pct": {},
+            "wards": [],
+            "hp": 890,
+            "max_hp": 890,
+            "power_pips": 4,
+            "school": "ice"
+          },
+          {
+            "seat": 1,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 890,
+            "max_hp": 890,
+            "school": "storm"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 0,
+          "deck_spell_ids": [
+            69,
+            172
+          ],
+          "accuracy_bonus": 30,
+          "hp": 900,
+          "max_hp": 1000,
+          "power_pips": 3,
+          "school": "storm",
+          "sideboard_spell_ids": [],
+          "hand_spell_ids": [
+            69,
+            172
+          ],
+          "stun_block_charges": 1
+        },
+        "seed": 91019
+      },
+      "solution_spell_ids": [
+        69,
+        172
+      ],
+      "seed": 91019,
+      "id": "team_stun_and_finish"
+    },
+    {
+      "description_key": "puzzle.malistaire_endurance.hint",
+      "difficulty": "grandmaster",
+      "title_key": "puzzle.malistaire_endurance.title",
+      "max_rounds": 4,
+      "scenario": {
+        "hanging_effects": {
+          "player_wards": [],
+          "enemy_wards": [],
+          "player_charms": []
+        },
+        "enemies": [
+          {
+            "seat": 0,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 950,
+            "max_hp": 10000,
+            "school": "death"
+          },
+          {
+            "seat": 1,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 550,
+            "max_hp": 1600,
+            "school": "myth"
+          },
+          {
+            "seat": 2,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 550,
+            "max_hp": 1600,
+            "school": "fire"
+          },
+          {
+            "seat": 3,
+            "resist_pct": {},
+            "wards": [],
+            "hp": 550,
+            "max_hp": 1600,
+            "school": "ice"
+          }
+        ],
+        "round": 1,
+        "first_team": "player",
+        "solution_targets": [
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          },
+          {
+            "team": "enemy",
+            "slot": 0
+          }
+        ],
+        "player": {
+          "discard_spell_ids": [],
+          "white_pips": 1,
+          "deck_spell_ids": [
+            189,
+            88,
+            169
+          ],
+          "accuracy_bonus": 30,
+          "hp": 350,
+          "max_hp": 1000,
+          "power_pips": 3,
+          "school": "death",
+          "sideboard_spell_ids": [
+            189,
+            194
+          ],
+          "hand_spell_ids": [
+            189,
+            88,
+            169
+          ]
+        },
+        "seed": 91020
+      },
+      "solution_spell_ids": [
+        189,
+        88,
+        169
+      ],
+      "seed": 91020,
+      "id": "malistaire_endurance"
+    }
+  ],
+  "schema_version": 1
+}

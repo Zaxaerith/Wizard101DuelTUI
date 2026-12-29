@@ -1,0 +1,45 @@
+Wizard101 Duel TUI (WDT) is an unofficial, non-commercial fan project. It is
+not affiliated with, endorsed by, or sponsored by KingsIsle Entertainment, Inc.
+Wizard101, Ravenwood, Wizard City, Krokotopia, Marleybone, MooShu, Dragonspyre,
+and associated characters, spell names, and visual designs are trademarks and
+properties of their respective rights holders.
+
+## Original project code and fallback assets
+
+Original WDT source code, tools, documentation, and pixel-art assets identified
+as `source: original-wdt` (including school fallback card faces, the fallback
+Spiral star-chart map, UI elements, and title crest) are licensed under
+GPL-3.0-only. See LICENSE for the complete license terms.
+
+## ADR-014: dual-track asset provenance & clean DMCA-strip architecture
+
+The sprite collection uses a strict two-track provenance model tracked in
+`assets/MANIFEST.toml`:
+
+- Original WDT sprites are marked `source: original-wdt` and carry the
+  `SPDX-License-Identifier: GPL-3.0-only` header.
+- Fan-made pixel adaptations derived offline from Wizard101 visual references
+  are stored strictly as text `.px v3` grids (zero raw binary `.png`/`.jpg`/`.wad`
+  files are committed), individually marked `source: adapted-w101` in
+  `assets/MANIFEST.toml`, and carry an unofficial fan-adaptation notice header.
+  Adapted sprites are explicitly NOT covered by GPL-3.0-only; their underlying
+  designs remain the property of KingsIsle Entertainment, Inc.
+- Adapted sprites can be excluded from any source or distribution tree in a
+  single operation to respond to a rights-holder request. `crates/wdt-tui/build.rs`
+  dynamically discovers available `.px` files and compiles cleanly with zero
+  errors when all `adapted-w101` assets are removed, falling back seamlessly to
+  the built-in `original-wdt` GPL-3.0-only sprites (verified continuously via
+  `python tools/public_source_check.py --check-dmca-strip` and runtime
+  `--original-art-only`).
+- Users may also load personal local `.px v3` sprite packs at runtime via
+  `--assets-dir <DIR>` or `assets_override/` (with `Ctrl+R` live hot reload).
+
+## Release v1.0.0 asset & data inventory
+
+- Embedded `.px v3` sprites registered in `assets/MANIFEST.toml`: 301 total
+  (`301` `source: original-wdt` under `GPL-3.0-only`, `0` `source: adapted-w101`),
+  including 7 high-detail `240x120` Spiral & Arc 1 World Zone maps.
+- Embedded Arc 1 static catalogs: 304 spells (174 trained, 85 Treasure Cards,
+  45 item cards), 42 gear presets, 12 minion templates, 7 companion presets,
+  5 worlds / 68 encounters, 20 tactical puzzles, 5 interactive tutorials, and
+  4 synchronized locales (`zh-CN`, `zh-TW`, `en`, `ja`).

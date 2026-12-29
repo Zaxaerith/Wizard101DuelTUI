@@ -1,0 +1,7445 @@
+{
+  "spells": [
+    {
+      "pip_cost": {
+        "fixed": 5
+      },
+      "effects": [
+        {
+          "kind": "multi_hit",
+          "hits": [
+            [
+              "myth",
+              50,
+              50
+            ],
+            [
+              "myth",
+              445,
+              445
+            ]
+          ]
+        }
+      ],
+      "slug": "minotaur",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 1,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 345,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 305
+        }
+      ],
+      "slug": "meteor_strike",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "all_enemies",
+      "base_accuracy": 75,
+      "training_point_cost": 1,
+      "id": 2,
+      "sprite_slug": "meteor_strike",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 300,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 240
+        }
+      ],
+      "slug": "magma_man",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 3,
+      "sprite_slug": "magma_man",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 6
+      },
+      "effects": [
+        {
+          "max": 540,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 460
+        }
+      ],
+      "slug": "magma_colossus",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 4,
+      "sprite_slug": "magma_colossus",
+      "required_level": 33,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 305,
+          "kind": "damage",
+          "school": "balance",
+          "per_pip": null,
+          "min": 245
+        }
+      ],
+      "slug": "locust_swarm",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "all_enemies",
+      "base_accuracy": 85,
+      "training_point_cost": 1,
+      "id": 5,
+      "sprite_slug": "locust_swarm",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "initial_min": 0,
+          "rounds": 3,
+          "tick_total": 180,
+          "school": "fire",
+          "initial_max": 0,
+          "kind": "dot",
+          "per_pip_tick_total": null
+        }
+      ],
+      "slug": "link",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 1,
+      "id": 6,
+      "sprite_slug": "link",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "initial_min": 50,
+          "rounds": 3,
+          "tick_total": 210,
+          "school": "storm",
+          "initial_max": 50,
+          "kind": "dot",
+          "per_pip_tick_total": null
+        }
+      ],
+      "slug": "lightning_elf",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 1,
+      "id": 7,
+      "sprite_slug": "lightning_elf",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 285,
+          "kind": "damage",
+          "school": "storm",
+          "per_pip": null,
+          "min": 245
+        }
+      ],
+      "slug": "lightning_bats",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 1,
+      "id": 8,
+      "sprite_slug": "lightning_bats",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 300,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 240
+        }
+      ],
+      "slug": "lifeclops",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 9,
+      "sprite_slug": "lifeclops",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 195,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 155
+        }
+      ],
+      "slug": "leprechaun",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 10,
+      "sprite_slug": "leprechaun",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 580,
+          "kind": "damage",
+          "school": "storm",
+          "per_pip": null,
+          "min": 520
+        }
+      ],
+      "slug": "kraken",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 1,
+      "id": 11,
+      "sprite_slug": "kraken",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": "all_pips",
+      "effects": [
+        {
+          "max": 100,
+          "kind": "damage",
+          "school": "balance",
+          "per_pip": 100,
+          "min": 100
+        }
+      ],
+      "slug": "judgement",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_enemy",
+      "base_accuracy": 85,
+      "training_point_cost": 1,
+      "id": 12,
+      "sprite_slug": "judgement",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 300,
+          "kind": "damage",
+          "school": "storm",
+          "per_pip": null,
+          "min": 240
+        }
+      ],
+      "slug": "jolted_snowman",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 13,
+      "sprite_slug": "jolted_snowman",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 105,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 65
+        }
+      ],
+      "slug": "imp",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 14,
+      "sprite_slug": "imp",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "kind": "multi_hit",
+          "hits": [
+            [
+              "fire",
+              250,
+              250
+            ],
+            [
+              "fire",
+              600,
+              600
+            ]
+          ]
+        }
+      ],
+      "slug": "immolate",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 1,
+      "id": 15,
+      "sprite_slug": "immolate",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 395,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 335
+        }
+      ],
+      "slug": "ice_wyvern",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 16,
+      "sprite_slug": "ice_wyvern",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 145,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 105
+        }
+      ],
+      "slug": "ice_snake",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 1,
+      "id": 17,
+      "sprite_slug": "ice_snake",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "initial_min": 30,
+          "rounds": 3,
+          "tick_total": 210,
+          "school": "ice",
+          "initial_max": 30,
+          "kind": "dot",
+          "per_pip_tick_total": null
+        }
+      ],
+      "slug": "ice_elf",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 1,
+      "id": 18,
+      "sprite_slug": "ice_elf",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 285,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 245
+        }
+      ],
+      "slug": "ice_bats",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 1,
+      "id": 19,
+      "sprite_slug": "ice_bats",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 6
+      },
+      "effects": [
+        {
+          "kind": "multi_hit",
+          "hits": [
+            [
+              "fire",
+              190,
+              190
+            ],
+            [
+              "ice",
+              190,
+              190
+            ],
+            [
+              "storm",
+              190,
+              190
+            ]
+          ]
+        }
+      ],
+      "slug": "hydra",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "all_enemies",
+      "base_accuracy": 85,
+      "training_point_cost": 1,
+      "id": 20,
+      "sprite_slug": "hydra",
+      "required_level": 33,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 325,
+          "kind": "damage",
+          "school": "myth",
+          "per_pip": null,
+          "min": 265
+        }
+      ],
+      "slug": "humongofrog",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "all_enemies",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 21,
+      "sprite_slug": "humongofrog",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 6
+      },
+      "effects": [
+        {
+          "max": 705,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 625
+        }
+      ],
+      "slug": "helephant",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 1,
+      "id": 22,
+      "sprite_slug": "helephant",
+      "required_level": 33,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": "all_pips",
+      "effects": [
+        {
+          "initial_min": 0,
+          "rounds": 3,
+          "tick_total": 130,
+          "school": "fire",
+          "initial_max": 0,
+          "kind": "dot",
+          "per_pip_tick_total": 130
+        }
+      ],
+      "slug": "heck_hound",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 1,
+      "id": 23,
+      "sprite_slug": "heck_hound",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 5
+      },
+      "effects": [
+        {
+          "kind": "multi_hit",
+          "hits": [
+            [
+              "ice",
+              50,
+              50
+            ],
+            [
+              "ice",
+              450,
+              450
+            ]
+          ]
+        }
+      ],
+      "slug": "frostbite",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 24,
+      "sprite_slug": "frostbite",
+      "required_level": 22,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "max": 475,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 475
+        },
+        {
+          "rounds": 1,
+          "kind": "apply_stun"
+        }
+      ],
+      "slug": "frost_giant",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "all_enemies",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 25,
+      "sprite_slug": "frost_giant",
+      "required_level": 42,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 105,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 65
+        }
+      ],
+      "slug": "frost_beetle",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 26,
+      "sprite_slug": "frost_beetle",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 8
+      },
+      "effects": [
+        {
+          "max": 620,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 540
+        }
+      ],
+      "slug": "forest_lord",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "all_enemies",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 27,
+      "sprite_slug": "forest_lord",
+      "required_level": 48,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 730,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 650
+        }
+      ],
+      "slug": "firezilla",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 1,
+      "id": 28,
+      "sprite_slug": "firezilla",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 145,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 105
+        }
+      ],
+      "slug": "fire_snake",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 1,
+      "id": 29,
+      "sprite_slug": "fire_snake",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 435,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 375
+        }
+      ],
+      "slug": "fire_shark",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 1,
+      "id": 30,
+      "sprite_slug": "fire_shark",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 580,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 520
+        }
+      ],
+      "slug": "fire_kraken",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 1,
+      "id": 31,
+      "sprite_slug": "fire_kraken",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "initial_min": 50,
+          "rounds": 3,
+          "tick_total": 210,
+          "school": "fire",
+          "initial_max": 50,
+          "kind": "dot",
+          "per_pip_tick_total": null
+        }
+      ],
+      "slug": "fire_elf",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 1,
+      "id": 32,
+      "sprite_slug": "fire_elf",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "initial_min": 300,
+          "rounds": 3,
+          "tick_total": 360,
+          "school": "fire",
+          "initial_max": 300,
+          "kind": "dot",
+          "per_pip_tick_total": null
+        }
+      ],
+      "slug": "fire_dragon",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "all_enemies",
+      "base_accuracy": 75,
+      "training_point_cost": 1,
+      "id": 33,
+      "sprite_slug": "fire_dragon",
+      "required_level": 42,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 120,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 80
+        }
+      ],
+      "slug": "fire_cat",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 1,
+      "id": 34,
+      "sprite_slug": "fire_cat",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 300,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 240
+        }
+      ],
+      "slug": "evil_snowman",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 35,
+      "sprite_slug": "evil_snowman",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 0,
+          "kind": "damage",
+          "school": "myth",
+          "per_pip": null,
+          "min": 0
+        }
+      ],
+      "slug": "draw_power",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "own_minion",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 36,
+      "sprite_slug": "draw_power",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 350,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 350
+        }
+      ],
+      "slug": "draw_health",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "own_minion",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 37,
+      "sprite_slug": "draw_health",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 450,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 450
+        }
+      ],
+      "slug": "drain_health",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "own_minion",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 38,
+      "sprite_slug": "drain_health",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 105,
+          "kind": "damage",
+          "school": "death",
+          "per_pip": null,
+          "min": 65
+        }
+      ],
+      "slug": "dark_sprite",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 85,
+      "training_point_cost": 1,
+      "id": 39,
+      "sprite_slug": "dark_sprite",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 325,
+          "kind": "damage",
+          "school": "myth",
+          "per_pip": null,
+          "min": 265
+        }
+      ],
+      "slug": "cyclops",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 40,
+      "sprite_slug": "cyclops",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 6
+      },
+      "effects": [
+        {
+          "max": 580,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 500
+        }
+      ],
+      "slug": "colossus",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 41,
+      "sprite_slug": "colossus",
+      "required_level": 33,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 6
+      },
+      "effects": [
+        {
+          "max": 595,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 515
+        }
+      ],
+      "slug": "centaur",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 42,
+      "sprite_slug": "centaur",
+      "required_level": 33,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 110,
+          "kind": "damage",
+          "school": "myth",
+          "per_pip": null,
+          "min": 70
+        }
+      ],
+      "slug": "blood_bat",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 43,
+      "sprite_slug": "blood_bat",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 290,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 250
+        }
+      ],
+      "slug": "blizzard",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "all_enemies",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 44,
+      "sprite_slug": "blizzard",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 305,
+          "kind": "damage",
+          "school": "death",
+          "per_pip": null,
+          "min": 245
+        }
+      ],
+      "slug": "banshee",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 85,
+      "training_point_cost": 1,
+      "id": 45,
+      "sprite_slug": "banshee",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 285,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 245
+        }
+      ],
+      "slug": "ash_bats",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 1,
+      "id": 46,
+      "sprite_slug": "ash_bats",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 275,
+          "kind": "heal",
+          "min": 275
+        }
+      ],
+      "slug": "unicorn",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "all_allies",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 47,
+      "sprite_slug": "unicorn",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "rounds": 3,
+          "tick_total": 270,
+          "kind": "hot",
+          "initial": 30
+        }
+      ],
+      "slug": "sprite",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 48,
+      "sprite_slug": "sprite",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 860,
+          "kind": "heal",
+          "min": 860
+        }
+      ],
+      "slug": "satyr",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 49,
+      "sprite_slug": "satyr",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "amount": 250,
+          "kind": "self_damage",
+          "school": "death"
+        },
+        {
+          "max": 250,
+          "kind": "heal",
+          "min": 250
+        }
+      ],
+      "slug": "sacrifice",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 50,
+      "sprite_slug": "sacrifice",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 5
+      },
+      "effects": [
+        {
+          "rounds": 3,
+          "tick_total": 1101,
+          "kind": "hot",
+          "initial": 52
+        }
+      ],
+      "slug": "regenerate",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 51,
+      "sprite_slug": "regenerate",
+      "required_level": 22,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "max": 650,
+          "kind": "heal",
+          "min": 650
+        },
+        {
+          "kind": "add_absorb",
+          "amount": 400
+        }
+      ],
+      "slug": "rebirth",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "all_allies",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 52,
+      "sprite_slug": "rebirth",
+      "required_level": 42,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 400,
+          "kind": "heal",
+          "min": 400
+        }
+      ],
+      "slug": "pixie",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 53,
+      "sprite_slug": "pixie",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 65,
+          "kind": "heal",
+          "min": 65
+        }
+      ],
+      "slug": "minor_blessing",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 54,
+      "sprite_slug": "minor_blessing",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 350,
+          "kind": "heal",
+          "min": 350
+        }
+      ],
+      "slug": "mend_minion",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "own_minion",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 55,
+      "sprite_slug": "mend_minion",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "rounds": 3,
+          "tick_total": 540,
+          "kind": "hot",
+          "initial": 0
+        }
+      ],
+      "slug": "helping_hands",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 56,
+      "sprite_slug": "helping_hands",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 420,
+          "kind": "heal",
+          "min": 420
+        }
+      ],
+      "slug": "fairy",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 57,
+      "sprite_slug": "fairy",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": "all_pips",
+      "effects": [
+        {
+          "max": 200,
+          "kind": "heal",
+          "min": 200
+        }
+      ],
+      "slug": "dryad",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 58,
+      "sprite_slug": "dryad",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "set_global",
+          "global_kind": "damage_mod",
+          "school": "fire",
+          "value_bp": 2500
+        }
+      ],
+      "slug": "wyldfire",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "global_field",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 59,
+      "sprite_slug": "wyldfire",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "set_global",
+          "global_kind": "damage_mod",
+          "school": "myth",
+          "value_bp": 2500
+        }
+      ],
+      "slug": "time_of_legend",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "global_field",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 60,
+      "sprite_slug": "time_of_legend",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "kind": "set_global",
+          "global_kind": "heal_mod",
+          "school": "universal",
+          "value_bp": 5000
+        }
+      ],
+      "slug": "sanctuary",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "global_field",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 61,
+      "sprite_slug": "sanctuary",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "kind": "set_global",
+          "global_kind": "damage_mod",
+          "school": "balance",
+          "value_bp": 3500
+        }
+      ],
+      "slug": "power_play",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "global_field",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 62,
+      "sprite_slug": "power_play",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "set_global",
+          "global_kind": "heal_mod",
+          "school": "universal",
+          "value_bp": -6500
+        }
+      ],
+      "slug": "doom_and_gloom",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "global_field",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 63,
+      "sprite_slug": "doom_and_gloom",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "kind": "set_global",
+          "global_kind": "damage_mod",
+          "school": "storm",
+          "value_bp": 2500
+        }
+      ],
+      "slug": "darkwind",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "global_field",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 64,
+      "sprite_slug": "darkwind",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "set_global",
+          "global_kind": "damage_mod",
+          "school": "ice",
+          "value_bp": 3500
+        }
+      ],
+      "slug": "balefrost",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "global_field",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 65,
+      "sprite_slug": "balefrost",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": -2500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "weakness",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_enemy",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 66,
+      "sprite_slug": "weakness",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "add_dispel",
+          "school": "myth"
+        }
+      ],
+      "slug": "vaporize",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 67,
+      "sprite_slug": "vaporize",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "add_dispel",
+          "school": "death"
+        }
+      ],
+      "slug": "strangle",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 68,
+      "sprite_slug": "strangle",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 3000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "storm",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "stormblade",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 69,
+      "sprite_slug": "stormblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "life",
+          "charm_kind": "damage_mod"
+        },
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "death",
+          "charm_kind": "damage_mod"
+        },
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "myth",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "spirit_blade",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 70,
+      "sprite_slug": "spirit_blade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "value_bp": -4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "accuracy_mod"
+        }
+      ],
+      "slug": "smoke_screen",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "all_enemies",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 71,
+      "sprite_slug": "smoke_screen",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "add_dispel",
+          "school": "fire"
+        }
+      ],
+      "slug": "quench",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 72,
+      "sprite_slug": "quench",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 1000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "accuracy_mod"
+        }
+      ],
+      "slug": "precision",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 73,
+      "sprite_slug": "precision",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "max": 480,
+          "kind": "damage",
+          "school": "balance",
+          "per_pip": null,
+          "min": 480
+        },
+        {
+          "value_bp": -2500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "power_nova",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "all_enemies",
+      "base_accuracy": 85,
+      "training_point_cost": 1,
+      "id": 74,
+      "sprite_slug": "power_nova",
+      "required_level": 42,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "value_bp": -2000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "plague",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "all_enemies",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 75,
+      "sprite_slug": "plague",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "myth",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "mythblade",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 76,
+      "sprite_slug": "mythblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "add_dispel",
+          "school": "ice"
+        }
+      ],
+      "slug": "melt",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 77,
+      "sprite_slug": "melt",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 1000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "storm",
+          "charm_kind": "accuracy_mod"
+        }
+      ],
+      "slug": "lightning_strike",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 78,
+      "sprite_slug": "lightning_strike",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "life",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "lifeblade",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 79,
+      "sprite_slug": "lifeblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": -5000,
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "incoming_heal_mod",
+          "school": "universal"
+        }
+      ],
+      "slug": "infection",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 80,
+      "sprite_slug": "infection",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "ice",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "iceblade",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 81,
+      "sprite_slug": "iceblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 3000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "outgoing_heal_mod"
+        }
+      ],
+      "slug": "guiding_light",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 82,
+      "sprite_slug": "guiding_light",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "value_bp": 1000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "accuracy_mod"
+        }
+      ],
+      "slug": "guidance",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "all_allies",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 83,
+      "sprite_slug": "guidance",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "fire",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "fireblade",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 84,
+      "sprite_slug": "fireblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "add_dispel",
+          "school": "life"
+        }
+      ],
+      "slug": "entangle",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 85,
+      "sprite_slug": "entangle",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "fire",
+          "charm_kind": "damage_mod"
+        },
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "ice",
+          "charm_kind": "damage_mod"
+        },
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "storm",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "elemental_blade",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 86,
+      "sprite_slug": "elemental_blade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "add_dispel",
+          "school": "storm"
+        }
+      ],
+      "slug": "dissipate",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 87,
+      "sprite_slug": "dissipate",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "death",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "deathblade",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 88,
+      "sprite_slug": "deathblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "value_bp": 3000,
+          "target_self": true,
+          "kind": "add_charm",
+          "school": "death",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "dark_pact",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 89,
+      "sprite_slug": "dark_pact",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "myth",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "buff_minion",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "own_minion",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 90,
+      "sprite_slug": "buff_minion",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "value_bp": 2000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "bladestorm",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "all_allies",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 91,
+      "sprite_slug": "bladestorm",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": -4500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "accuracy_mod"
+        }
+      ],
+      "slug": "black_mantle",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 92,
+      "sprite_slug": "black_mantle",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 2500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "balanceblade",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 93,
+      "sprite_slug": "balanceblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2000,
+          "school": "storm"
+        }
+      ],
+      "slug": "windstorm",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "all_enemies",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 94,
+      "sprite_slug": "windstorm",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "storm"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "fire"
+        }
+      ],
+      "slug": "volcanic_shield",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 95,
+      "sprite_slug": "volcanic_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -5000,
+          "school": "universal"
+        }
+      ],
+      "slug": "tower_shield",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 96,
+      "sprite_slug": "tower_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "ice"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "fire"
+        }
+      ],
+      "slug": "thermic_shield",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 97,
+      "sprite_slug": "thermic_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "kind": "add_stun_block",
+          "charges": 2
+        }
+      ],
+      "slug": "stun_block",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 98,
+      "sprite_slug": "stun_block",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "storm"
+        }
+      ],
+      "slug": "storm_trap",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 99,
+      "sprite_slug": "storm_trap",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -8000,
+          "school": "storm"
+        }
+      ],
+      "slug": "storm_shield",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 100,
+      "sprite_slug": "storm_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "life"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "death"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "myth"
+        }
+      ],
+      "slug": "spirit_trap",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 101,
+      "sprite_slug": "spirit_trap",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -5000,
+          "school": "life"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -5000,
+          "school": "death"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -5000,
+          "school": "myth"
+        }
+      ],
+      "slug": "spirit_shield",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 102,
+      "sprite_slug": "spirit_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "kind": "add_absorb",
+          "amount": 400
+        }
+      ],
+      "slug": "spirit_armor",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 103,
+      "sprite_slug": "spirit_armor",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -8000,
+          "school": "ice"
+        }
+      ],
+      "slug": "snow_shield",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 104,
+      "sprite_slug": "snow_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "myth"
+        }
+      ],
+      "slug": "shield_minion",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "own_minion",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 105,
+      "sprite_slug": "shield_minion",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "myth"
+        }
+      ],
+      "slug": "myth_trap",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 106,
+      "sprite_slug": "myth_trap",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -8000,
+          "school": "myth"
+        }
+      ],
+      "slug": "myth_shield",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 107,
+      "sprite_slug": "myth_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "life"
+        }
+      ],
+      "slug": "life_trap",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 108,
+      "sprite_slug": "life_trap",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -8000,
+          "school": "life"
+        }
+      ],
+      "slug": "life_shield",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 109,
+      "sprite_slug": "life_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "death"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "myth"
+        }
+      ],
+      "slug": "legend_shield",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 110,
+      "sprite_slug": "legend_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 3000,
+          "school": "ice"
+        }
+      ],
+      "slug": "ice_trap",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 111,
+      "sprite_slug": "ice_trap",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": "all_pips",
+      "effects": [
+        {
+          "kind": "add_absorb",
+          "amount": 125
+        }
+      ],
+      "slug": "ice_armor",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "self_only",
+      "base_accuracy": 90,
+      "training_point_cost": 1,
+      "id": 112,
+      "sprite_slug": "ice_armor",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 3000,
+          "school": "universal"
+        }
+      ],
+      "slug": "hex",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 113,
+      "sprite_slug": "hex",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "storm"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "ice"
+        }
+      ],
+      "slug": "glacial_shield",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 114,
+      "sprite_slug": "glacial_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "fire"
+        }
+      ],
+      "slug": "fuel",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 115,
+      "sprite_slug": "fuel",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "fire"
+        }
+      ],
+      "slug": "fire_trap",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 116,
+      "sprite_slug": "fire_trap",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -8000,
+          "school": "fire"
+        }
+      ],
+      "slug": "fire_shield",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 117,
+      "sprite_slug": "fire_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "value_bp": 7000,
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "school": "universal"
+        },
+        {
+          "value_bp": 3000,
+          "target_self": true,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "school": "universal"
+        }
+      ],
+      "slug": "feint",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 118,
+      "sprite_slug": "feint",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "life"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "death"
+        }
+      ],
+      "slug": "ether_shield",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 119,
+      "sprite_slug": "ether_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "fire"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "ice"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "storm"
+        }
+      ],
+      "slug": "elemental_trap",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 120,
+      "sprite_slug": "elemental_trap",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -5000,
+          "school": "fire"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -5000,
+          "school": "ice"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -5000,
+          "school": "storm"
+        }
+      ],
+      "slug": "elemental_shield",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 121,
+      "sprite_slug": "elemental_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "life"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -7000,
+          "school": "myth"
+        }
+      ],
+      "slug": "dream_shield",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 122,
+      "sprite_slug": "dream_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 3000,
+          "school": "death"
+        }
+      ],
+      "slug": "death_trap",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 123,
+      "sprite_slug": "death_trap",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -8000,
+          "school": "death"
+        }
+      ],
+      "slug": "death_shield",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 124,
+      "sprite_slug": "death_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2000,
+          "school": "universal"
+        }
+      ],
+      "slug": "curse",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 125,
+      "sprite_slug": "curse",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "minion_template_id": "storm_elemental",
+          "kind": "summon_minion"
+        }
+      ],
+      "slug": "water_elemental",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 126,
+      "sprite_slug": "water_elemental",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": "all_pips",
+      "effects": [
+        {
+          "minion_template_id": "troll",
+          "kind": "summon_minion"
+        }
+      ],
+      "slug": "troll_minion",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 127,
+      "sprite_slug": "troll_minion",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [],
+      "slug": "triage",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 128,
+      "sprite_slug": "triage",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "gain_pips_self",
+          "white_pips": 0
+        }
+      ],
+      "slug": "tranquilize",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 129,
+      "sprite_slug": "tranquilize",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "gain_pips_self",
+          "white_pips": 0
+        }
+      ],
+      "slug": "taunt",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "all_enemies",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 130,
+      "sprite_slug": "taunt",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "gain_pips_self",
+          "white_pips": 0
+        }
+      ],
+      "slug": "subdue",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 131,
+      "sprite_slug": "subdue",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "rounds": 1,
+          "kind": "apply_stun"
+        }
+      ],
+      "slug": "stun",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 1,
+      "id": 132,
+      "sprite_slug": "stun",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "to": "myth",
+          "kind": "add_prism",
+          "from": "storm"
+        }
+      ],
+      "slug": "storm_prism",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 133,
+      "sprite_slug": "storm_prism",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [],
+      "slug": "steal_ward",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 134,
+      "sprite_slug": "steal_ward",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [],
+      "slug": "steal_charm",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 135,
+      "sprite_slug": "steal_charm",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "minion_template_id": "sprite_guardian",
+          "kind": "summon_minion"
+        }
+      ],
+      "slug": "sprite_guardian",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 136,
+      "sprite_slug": "sprite_guardian",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "minion_template_id": "spectral_minion",
+          "kind": "summon_minion"
+        }
+      ],
+      "slug": "spectral_minion",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 137,
+      "sprite_slug": "spectral_minion",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "gain_pips_self",
+          "white_pips": 0
+        }
+      ],
+      "slug": "soothe",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 138,
+      "sprite_slug": "soothe",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "kind": "remove_wards",
+          "positive": true,
+          "count": 1
+        }
+      ],
+      "slug": "pierce",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 1,
+      "id": 139,
+      "sprite_slug": "pierce",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": "all_pips",
+      "effects": [
+        {
+          "kind": "gain_pips_self",
+          "white_pips": 0
+        }
+      ],
+      "slug": "pacify",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 140,
+      "sprite_slug": "pacify",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "to": "storm",
+          "kind": "add_prism",
+          "from": "myth"
+        }
+      ],
+      "slug": "myth_prism",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 141,
+      "sprite_slug": "myth_prism",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "minion_template_id": "minotaur",
+          "kind": "summon_minion"
+        }
+      ],
+      "slug": "minotaur_minion",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 142,
+      "sprite_slug": "minotaur_minion",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": "all_pips",
+      "effects": [
+        {
+          "kind": "gain_pips_self",
+          "white_pips": 0
+        }
+      ],
+      "slug": "mega_tranquilize",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 143,
+      "sprite_slug": "mega_tranquilize",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "to": "fire",
+          "kind": "add_prism",
+          "from": "ice"
+        }
+      ],
+      "slug": "mass_ice_prism",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "all_enemies",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 144,
+      "sprite_slug": "mass_ice_prism",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "to": "ice",
+          "kind": "add_prism",
+          "from": "fire"
+        }
+      ],
+      "slug": "mass_fire_prism",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "all_enemies",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 145,
+      "sprite_slug": "mass_fire_prism",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "minion_template_id": "mander",
+          "kind": "summon_minion"
+        }
+      ],
+      "slug": "mander_minion",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 146,
+      "sprite_slug": "mander_minion",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "to": "death",
+          "kind": "add_prism",
+          "from": "life"
+        }
+      ],
+      "slug": "life_prism",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 147,
+      "sprite_slug": "life_prism",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "to": "fire",
+          "kind": "add_prism",
+          "from": "ice"
+        }
+      ],
+      "slug": "ice_prism",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 148,
+      "sprite_slug": "ice_prism",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "minion_template_id": "ice_guardian",
+          "kind": "summon_minion"
+        }
+      ],
+      "slug": "ice_guardian",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 149,
+      "sprite_slug": "ice_guardian",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "minion_template_id": "golem",
+          "kind": "summon_minion"
+        }
+      ],
+      "slug": "golem_minion",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 150,
+      "sprite_slug": "golem_minion",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "rounds": 1,
+          "kind": "apply_stun"
+        }
+      ],
+      "slug": "freeze",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 1,
+      "id": 151,
+      "sprite_slug": "freeze",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "to": "ice",
+          "kind": "add_prism",
+          "from": "fire"
+        }
+      ],
+      "slug": "fire_prism",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 152,
+      "sprite_slug": "fire_prism",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "minion_template_id": "fire_elemental",
+          "kind": "summon_minion"
+        }
+      ],
+      "slug": "fire_elemental",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 153,
+      "sprite_slug": "fire_elemental",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "amount": 500,
+          "kind": "self_damage",
+          "school": "death"
+        },
+        {
+          "kind": "gain_pips_self",
+          "white_pips": 3
+        }
+      ],
+      "slug": "empower",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 154,
+      "sprite_slug": "empower",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "kind": "transfer_pips",
+          "white_pips": 2
+        }
+      ],
+      "slug": "donate_power",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 155,
+      "sprite_slug": "donate_power",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "kind": "gain_pips_self",
+          "white_pips": 0
+        }
+      ],
+      "slug": "distract",
+      "source_kind": "trained",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 156,
+      "sprite_slug": "distract",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "kind": "cleanse_charms",
+          "positive": true,
+          "count": 1
+        }
+      ],
+      "slug": "disarm",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 157,
+      "sprite_slug": "disarm",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "to": "life",
+          "kind": "add_prism",
+          "from": "death"
+        }
+      ],
+      "slug": "death_prism",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 158,
+      "sprite_slug": "death_prism",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": "all_pips",
+      "effects": [
+        {
+          "minion_template_id": "cyclops",
+          "kind": "summon_minion"
+        }
+      ],
+      "slug": "cyclops_minion",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "self_only",
+      "base_accuracy": 85,
+      "training_point_cost": 1,
+      "id": 159,
+      "sprite_slug": "cyclops_minion",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "kind": "remove_wards",
+          "positive": false,
+          "count": 1
+        }
+      ],
+      "slug": "cleanse_ward",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 160,
+      "sprite_slug": "cleanse_ward",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "kind": "cleanse_charms",
+          "positive": false,
+          "count": 1
+        }
+      ],
+      "slug": "cleanse_charm",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 161,
+      "sprite_slug": "cleanse_charm",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "rounds": 1,
+          "kind": "apply_stun"
+        }
+      ],
+      "slug": "choke",
+      "source_kind": "trained",
+      "school": "fire",
+      "target_kind": "all_enemies",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 162,
+      "sprite_slug": "choke",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "gain_pips_self",
+          "white_pips": 0
+        }
+      ],
+      "slug": "calm",
+      "source_kind": "trained",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 163,
+      "sprite_slug": "calm",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "rounds": 1,
+          "kind": "apply_stun"
+        }
+      ],
+      "slug": "blinding_light",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "all_enemies",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 164,
+      "sprite_slug": "blinding_light",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [],
+      "slug": "beguile",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 85,
+      "training_point_cost": 1,
+      "id": 165,
+      "sprite_slug": "beguile",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": "all_pips",
+      "effects": [
+        {
+          "minion_template_id": "animate",
+          "kind": "summon_minion"
+        }
+      ],
+      "slug": "animate",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 166,
+      "sprite_slug": "animate",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 6
+      },
+      "effects": [
+        {
+          "max": 500,
+          "kind": "drain",
+          "drain_pct": 50,
+          "school": "death",
+          "min": 500
+        }
+      ],
+      "slug": "wraith",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 85,
+      "training_point_cost": 1,
+      "id": 167,
+      "sprite_slug": "wraith",
+      "required_level": 33,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 350,
+          "kind": "drain",
+          "drain_pct": 50,
+          "school": "death",
+          "min": 350
+        }
+      ],
+      "slug": "vampire",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 85,
+      "training_point_cost": 1,
+      "id": 168,
+      "sprite_slug": "vampire",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "max": 400,
+          "kind": "drain",
+          "drain_pct": 50,
+          "school": "death",
+          "min": 400
+        }
+      ],
+      "slug": "scarecrow",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "all_enemies",
+      "base_accuracy": 85,
+      "training_point_cost": 1,
+      "id": 169,
+      "sprite_slug": "scarecrow",
+      "required_level": 42,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 160,
+          "kind": "drain",
+          "drain_pct": 50,
+          "school": "death",
+          "min": 160
+        }
+      ],
+      "slug": "ghoul",
+      "source_kind": "trained",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 85,
+      "training_point_cost": 1,
+      "id": 170,
+      "sprite_slug": "ghoul",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "kind": "multi_hit",
+          "hits": [
+            [
+              "myth",
+              50,
+              50
+            ],
+            [
+              "myth",
+              650,
+              650
+            ]
+          ]
+        }
+      ],
+      "slug": "orthrus",
+      "source_kind": "trained",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 1,
+      "id": 171,
+      "sprite_slug": "orthrus",
+      "required_level": 48,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "max": 690,
+          "kind": "damage",
+          "school": "storm",
+          "per_pip": null,
+          "min": 690
+        },
+        {
+          "rounds": 1,
+          "kind": "apply_stun"
+        }
+      ],
+      "slug": "storm_lord",
+      "source_kind": "trained",
+      "school": "storm",
+      "target_kind": "all_enemies",
+      "base_accuracy": 70,
+      "training_point_cost": 1,
+      "id": 172,
+      "sprite_slug": "storm_lord",
+      "required_level": 42,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "kind": "reshuffle"
+        }
+      ],
+      "slug": "reshuffle",
+      "source_kind": "trained",
+      "school": "universal",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 173,
+      "sprite_slug": "reshuffle",
+      "required_level": 20,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "kind": "add_dispel",
+          "school": "balance"
+        }
+      ],
+      "slug": "unbalance",
+      "source_kind": "trained",
+      "school": "balance",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 1,
+      "id": 174,
+      "sprite_slug": "unbalance",
+      "required_level": 20,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "fire",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_fireblade_40pct",
+      "source_kind": "treasure_card",
+      "name": "Fire Blade 40% TC",
+      "school": "fire",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 175,
+      "sprite_slug": "fireblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "fire",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_fireblade_45pct",
+      "source_kind": "treasure_card",
+      "name": "Fire Blade 45% TC",
+      "school": "fire",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 176,
+      "sprite_slug": "fireblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "ice",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_iceblade_40pct",
+      "source_kind": "treasure_card",
+      "name": "Ice Blade 40% TC",
+      "school": "ice",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 177,
+      "sprite_slug": "iceblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "ice",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_iceblade_45pct",
+      "source_kind": "treasure_card",
+      "name": "Ice Blade 45% TC",
+      "school": "ice",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 178,
+      "sprite_slug": "iceblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "storm",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_stormblade_40pct",
+      "source_kind": "treasure_card",
+      "name": "Storm Blade 40% TC",
+      "school": "storm",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 179,
+      "sprite_slug": "stormblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "storm",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_stormblade_45pct",
+      "source_kind": "treasure_card",
+      "name": "Storm Blade 45% TC",
+      "school": "storm",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 180,
+      "sprite_slug": "stormblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "myth",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_mythblade_40pct",
+      "source_kind": "treasure_card",
+      "name": "Myth Blade 40% TC",
+      "school": "myth",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 181,
+      "sprite_slug": "mythblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "myth",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_mythblade_45pct",
+      "source_kind": "treasure_card",
+      "name": "Myth Blade 45% TC",
+      "school": "myth",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 182,
+      "sprite_slug": "mythblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "life",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_lifeblade_40pct",
+      "source_kind": "treasure_card",
+      "name": "Life Blade 40% TC",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 183,
+      "sprite_slug": "lifeblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "life",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_lifeblade_45pct",
+      "source_kind": "treasure_card",
+      "name": "Life Blade 45% TC",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 184,
+      "sprite_slug": "lifeblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "death",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_deathblade_40pct",
+      "source_kind": "treasure_card",
+      "name": "Death Blade 40% TC",
+      "school": "death",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 185,
+      "sprite_slug": "deathblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "death",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_deathblade_45pct",
+      "source_kind": "treasure_card",
+      "name": "Death Blade 45% TC",
+      "school": "death",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 186,
+      "sprite_slug": "deathblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_balanceblade_40pct",
+      "source_kind": "treasure_card",
+      "name": "Balance Blade 40% TC",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 187,
+      "sprite_slug": "balanceblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_balanceblade_45pct",
+      "source_kind": "treasure_card",
+      "name": "Balance Blade 45% TC",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 188,
+      "sprite_slug": "balanceblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "value_bp": 7500,
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "school": "universal"
+        },
+        {
+          "value_bp": 3000,
+          "target_self": true,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "school": "universal"
+        }
+      ],
+      "slug": "tc_feint",
+      "source_kind": "treasure_card",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 189,
+      "sprite_slug": "feint",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "shield",
+          "value_bp": -5000,
+          "school": "universal"
+        }
+      ],
+      "slug": "tc_tower_shield",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 190,
+      "sprite_slug": "tower_shield",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "kind": "cleanse_charms",
+          "positive": false,
+          "count": 1
+        }
+      ],
+      "slug": "tc_cleanse_charm",
+      "source_kind": "treasure_card",
+      "school": "storm",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 191,
+      "sprite_slug": "cleanse_charm",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "kind": "remove_wards",
+          "positive": true,
+          "count": 1
+        }
+      ],
+      "slug": "tc_pierce",
+      "source_kind": "treasure_card",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 0,
+      "id": 192,
+      "sprite_slug": "pierce",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "amount": 500,
+          "kind": "self_damage",
+          "school": "death"
+        },
+        {
+          "kind": "gain_pips_self",
+          "white_pips": 3
+        }
+      ],
+      "slug": "tc_empower",
+      "source_kind": "treasure_card",
+      "school": "death",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 193,
+      "sprite_slug": "empower",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "kind": "reshuffle"
+        }
+      ],
+      "slug": "tc_reshuffle",
+      "source_kind": "treasure_card",
+      "school": "universal",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 194,
+      "sprite_slug": "reshuffle",
+      "required_level": 20,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 8
+      },
+      "effects": [
+        {
+          "max": 620,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 540
+        }
+      ],
+      "slug": "tc_forest_lord",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "all_enemies",
+      "base_accuracy": 90,
+      "training_point_cost": 0,
+      "id": 195,
+      "sprite_slug": "forest_lord",
+      "required_level": 48,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "fire",
+          "charm_kind": "damage_mod"
+        },
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "ice",
+          "charm_kind": "damage_mod"
+        },
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "storm",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_elemental_blade",
+      "source_kind": "treasure_card",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 196,
+      "sprite_slug": "elemental_blade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "fire"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "ice"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "storm"
+        }
+      ],
+      "slug": "tc_elemental_trap",
+      "source_kind": "treasure_card",
+      "school": "balance",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 197,
+      "sprite_slug": "elemental_trap",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "life",
+          "charm_kind": "damage_mod"
+        },
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "death",
+          "charm_kind": "damage_mod"
+        },
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "myth",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_spirit_blade",
+      "source_kind": "treasure_card",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 198,
+      "sprite_slug": "spirit_blade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "life"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "death"
+        },
+        {
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "myth"
+        }
+      ],
+      "slug": "tc_spirit_trap",
+      "source_kind": "treasure_card",
+      "school": "balance",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 199,
+      "sprite_slug": "spirit_trap",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "fire",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_fireblade",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 200,
+      "sprite_slug": "fireblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "ice",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_iceblade",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 201,
+      "sprite_slug": "iceblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 3000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "storm",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_stormblade",
+      "source_kind": "treasure_card",
+      "school": "storm",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 202,
+      "sprite_slug": "stormblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 3500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "myth",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_mythblade",
+      "source_kind": "treasure_card",
+      "school": "myth",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 203,
+      "sprite_slug": "mythblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "life",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_lifeblade",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 204,
+      "sprite_slug": "lifeblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 4000,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "death",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_deathblade",
+      "source_kind": "treasure_card",
+      "school": "death",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 205,
+      "sprite_slug": "deathblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 2500,
+          "target_self": false,
+          "kind": "add_charm",
+          "school": "universal",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "tc_balanceblade",
+      "source_kind": "treasure_card",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 206,
+      "sprite_slug": "balanceblade",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 5
+      },
+      "effects": [
+        {
+          "kind": "multi_hit",
+          "hits": [
+            [
+              "myth",
+              50,
+              50
+            ],
+            [
+              "myth",
+              445,
+              445
+            ]
+          ]
+        }
+      ],
+      "slug": "tc_minotaur",
+      "source_kind": "treasure_card",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 207,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 345,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 305
+        }
+      ],
+      "slug": "tc_meteor_strike",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "all_enemies",
+      "base_accuracy": 75,
+      "training_point_cost": 0,
+      "id": 208,
+      "sprite_slug": "meteor_strike",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 300,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 240
+        }
+      ],
+      "slug": "tc_magma_man",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 209,
+      "sprite_slug": "magma_man",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 6
+      },
+      "effects": [
+        {
+          "max": 540,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 460
+        }
+      ],
+      "slug": "tc_magma_colossus",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 210,
+      "sprite_slug": "magma_colossus",
+      "required_level": 33,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 305,
+          "kind": "damage",
+          "school": "balance",
+          "per_pip": null,
+          "min": 245
+        }
+      ],
+      "slug": "tc_locust_swarm",
+      "source_kind": "treasure_card",
+      "school": "balance",
+      "target_kind": "all_enemies",
+      "base_accuracy": 85,
+      "training_point_cost": 0,
+      "id": 211,
+      "sprite_slug": "locust_swarm",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "initial_min": 0,
+          "rounds": 3,
+          "tick_total": 180,
+          "school": "fire",
+          "initial_max": 0,
+          "kind": "dot",
+          "per_pip_tick_total": null
+        }
+      ],
+      "slug": "tc_link",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 0,
+      "id": 212,
+      "sprite_slug": "link",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "initial_min": 50,
+          "rounds": 3,
+          "tick_total": 210,
+          "school": "storm",
+          "initial_max": 50,
+          "kind": "dot",
+          "per_pip_tick_total": null
+        }
+      ],
+      "slug": "tc_lightning_elf",
+      "source_kind": "treasure_card",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 0,
+      "id": 213,
+      "sprite_slug": "lightning_elf",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 285,
+          "kind": "damage",
+          "school": "storm",
+          "per_pip": null,
+          "min": 245
+        }
+      ],
+      "slug": "tc_lightning_bats",
+      "source_kind": "treasure_card",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 0,
+      "id": 214,
+      "sprite_slug": "lightning_bats",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 300,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 240
+        }
+      ],
+      "slug": "tc_lifeclops",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 90,
+      "training_point_cost": 0,
+      "id": 215,
+      "sprite_slug": "lifeclops",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 195,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 155
+        }
+      ],
+      "slug": "tc_leprechaun",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 90,
+      "training_point_cost": 0,
+      "id": 216,
+      "sprite_slug": "leprechaun",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 580,
+          "kind": "damage",
+          "school": "storm",
+          "per_pip": null,
+          "min": 520
+        }
+      ],
+      "slug": "tc_kraken",
+      "source_kind": "treasure_card",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 0,
+      "id": 217,
+      "sprite_slug": "kraken",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": "all_pips",
+      "effects": [
+        {
+          "max": 100,
+          "kind": "damage",
+          "school": "balance",
+          "per_pip": 100,
+          "min": 100
+        }
+      ],
+      "slug": "tc_judgement",
+      "source_kind": "treasure_card",
+      "school": "balance",
+      "target_kind": "single_enemy",
+      "base_accuracy": 85,
+      "training_point_cost": 0,
+      "id": 218,
+      "sprite_slug": "judgement",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 300,
+          "kind": "damage",
+          "school": "storm",
+          "per_pip": null,
+          "min": 240
+        }
+      ],
+      "slug": "tc_jolted_snowman",
+      "source_kind": "treasure_card",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 219,
+      "sprite_slug": "jolted_snowman",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 105,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 65
+        }
+      ],
+      "slug": "tc_imp",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 90,
+      "training_point_cost": 0,
+      "id": 220,
+      "sprite_slug": "imp",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "kind": "multi_hit",
+          "hits": [
+            [
+              "fire",
+              250,
+              250
+            ],
+            [
+              "fire",
+              600,
+              600
+            ]
+          ]
+        }
+      ],
+      "slug": "tc_immolate",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 0,
+      "id": 221,
+      "sprite_slug": "immolate",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 395,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 335
+        }
+      ],
+      "slug": "tc_ice_wyvern",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 222,
+      "sprite_slug": "ice_wyvern",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 145,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 105
+        }
+      ],
+      "slug": "tc_ice_snake",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 0,
+      "id": 223,
+      "sprite_slug": "ice_snake",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "initial_min": 30,
+          "rounds": 3,
+          "tick_total": 210,
+          "school": "ice",
+          "initial_max": 30,
+          "kind": "dot",
+          "per_pip_tick_total": null
+        }
+      ],
+      "slug": "tc_ice_elf",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 0,
+      "id": 224,
+      "sprite_slug": "ice_elf",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 285,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 245
+        }
+      ],
+      "slug": "tc_ice_bats",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 0,
+      "id": 225,
+      "sprite_slug": "ice_bats",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 6
+      },
+      "effects": [
+        {
+          "kind": "multi_hit",
+          "hits": [
+            [
+              "fire",
+              190,
+              190
+            ],
+            [
+              "ice",
+              190,
+              190
+            ],
+            [
+              "storm",
+              190,
+              190
+            ]
+          ]
+        }
+      ],
+      "slug": "tc_hydra",
+      "source_kind": "treasure_card",
+      "school": "balance",
+      "target_kind": "all_enemies",
+      "base_accuracy": 85,
+      "training_point_cost": 0,
+      "id": 226,
+      "sprite_slug": "hydra",
+      "required_level": 33,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 325,
+          "kind": "damage",
+          "school": "myth",
+          "per_pip": null,
+          "min": 265
+        }
+      ],
+      "slug": "tc_humongofrog",
+      "source_kind": "treasure_card",
+      "school": "myth",
+      "target_kind": "all_enemies",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 227,
+      "sprite_slug": "humongofrog",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 6
+      },
+      "effects": [
+        {
+          "max": 705,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 625
+        }
+      ],
+      "slug": "tc_helephant",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 0,
+      "id": 228,
+      "sprite_slug": "helephant",
+      "required_level": 33,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": "all_pips",
+      "effects": [
+        {
+          "initial_min": 0,
+          "rounds": 3,
+          "tick_total": 130,
+          "school": "fire",
+          "initial_max": 0,
+          "kind": "dot",
+          "per_pip_tick_total": 130
+        }
+      ],
+      "slug": "tc_heck_hound",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 0,
+      "id": 229,
+      "sprite_slug": "heck_hound",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 5
+      },
+      "effects": [
+        {
+          "kind": "multi_hit",
+          "hits": [
+            [
+              "ice",
+              50,
+              50
+            ],
+            [
+              "ice",
+              450,
+              450
+            ]
+          ]
+        }
+      ],
+      "slug": "tc_frostbite",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 230,
+      "sprite_slug": "frostbite",
+      "required_level": 22,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "max": 475,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 475
+        },
+        {
+          "rounds": 1,
+          "kind": "apply_stun"
+        }
+      ],
+      "slug": "tc_frost_giant",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "all_enemies",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 231,
+      "sprite_slug": "frost_giant",
+      "required_level": 42,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 105,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 65
+        }
+      ],
+      "slug": "tc_frost_beetle",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 232,
+      "sprite_slug": "frost_beetle",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 730,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 650
+        }
+      ],
+      "slug": "tc_firezilla",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 0,
+      "id": 233,
+      "sprite_slug": "firezilla",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 145,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 105
+        }
+      ],
+      "slug": "tc_fire_snake",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 0,
+      "id": 234,
+      "sprite_slug": "fire_snake",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 435,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 375
+        }
+      ],
+      "slug": "tc_fire_shark",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 0,
+      "id": 235,
+      "sprite_slug": "fire_shark",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 580,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 520
+        }
+      ],
+      "slug": "tc_fire_kraken",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 0,
+      "id": 236,
+      "sprite_slug": "fire_kraken",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "initial_min": 50,
+          "rounds": 3,
+          "tick_total": 210,
+          "school": "fire",
+          "initial_max": 50,
+          "kind": "dot",
+          "per_pip_tick_total": null
+        }
+      ],
+      "slug": "tc_fire_elf",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 0,
+      "id": 237,
+      "sprite_slug": "fire_elf",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "initial_min": 300,
+          "rounds": 3,
+          "tick_total": 360,
+          "school": "fire",
+          "initial_max": 300,
+          "kind": "dot",
+          "per_pip_tick_total": null
+        }
+      ],
+      "slug": "tc_fire_dragon",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "all_enemies",
+      "base_accuracy": 75,
+      "training_point_cost": 0,
+      "id": 238,
+      "sprite_slug": "fire_dragon",
+      "required_level": 42,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 120,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 80
+        }
+      ],
+      "slug": "tc_fire_cat",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 75,
+      "training_point_cost": 0,
+      "id": 239,
+      "sprite_slug": "fire_cat",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 300,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 240
+        }
+      ],
+      "slug": "tc_evil_snowman",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 240,
+      "sprite_slug": "evil_snowman",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 0,
+          "kind": "damage",
+          "school": "myth",
+          "per_pip": null,
+          "min": 0
+        }
+      ],
+      "slug": "tc_draw_power",
+      "source_kind": "treasure_card",
+      "school": "myth",
+      "target_kind": "own_minion",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 241,
+      "sprite_slug": "draw_power",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 350,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 350
+        }
+      ],
+      "slug": "tc_draw_health",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "own_minion",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 242,
+      "sprite_slug": "draw_health",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 450,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 450
+        }
+      ],
+      "slug": "tc_drain_health",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "own_minion",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 243,
+      "sprite_slug": "drain_health",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 105,
+          "kind": "damage",
+          "school": "death",
+          "per_pip": null,
+          "min": 65
+        }
+      ],
+      "slug": "tc_dark_sprite",
+      "source_kind": "treasure_card",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 85,
+      "training_point_cost": 0,
+      "id": 244,
+      "sprite_slug": "dark_sprite",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 325,
+          "kind": "damage",
+          "school": "myth",
+          "per_pip": null,
+          "min": 265
+        }
+      ],
+      "slug": "tc_cyclops",
+      "source_kind": "treasure_card",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 245,
+      "sprite_slug": "cyclops",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 6
+      },
+      "effects": [
+        {
+          "max": 580,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 500
+        }
+      ],
+      "slug": "tc_colossus",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 246,
+      "sprite_slug": "colossus",
+      "required_level": 33,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 6
+      },
+      "effects": [
+        {
+          "max": 595,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 515
+        }
+      ],
+      "slug": "tc_centaur",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 90,
+      "training_point_cost": 0,
+      "id": 247,
+      "sprite_slug": "centaur",
+      "required_level": 33,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "max": 110,
+          "kind": "damage",
+          "school": "myth",
+          "per_pip": null,
+          "min": 70
+        }
+      ],
+      "slug": "tc_blood_bat",
+      "source_kind": "treasure_card",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 248,
+      "sprite_slug": "blood_bat",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 290,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 250
+        }
+      ],
+      "slug": "tc_blizzard",
+      "source_kind": "treasure_card",
+      "school": "ice",
+      "target_kind": "all_enemies",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 249,
+      "sprite_slug": "blizzard",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 305,
+          "kind": "damage",
+          "school": "death",
+          "per_pip": null,
+          "min": 245
+        }
+      ],
+      "slug": "tc_banshee",
+      "source_kind": "treasure_card",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 85,
+      "training_point_cost": 0,
+      "id": 250,
+      "sprite_slug": "banshee",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 285,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 245
+        }
+      ],
+      "slug": "tc_ash_bats",
+      "source_kind": "treasure_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 70,
+      "training_point_cost": 0,
+      "id": 251,
+      "sprite_slug": "ash_bats",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "max": 275,
+          "kind": "heal",
+          "min": 275
+        }
+      ],
+      "slug": "tc_unicorn",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "all_allies",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 252,
+      "sprite_slug": "unicorn",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 1
+      },
+      "effects": [
+        {
+          "rounds": 3,
+          "tick_total": 270,
+          "kind": "hot",
+          "initial": 30
+        }
+      ],
+      "slug": "tc_sprite",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 90,
+      "training_point_cost": 0,
+      "id": 253,
+      "sprite_slug": "sprite",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 860,
+          "kind": "heal",
+          "min": 860
+        }
+      ],
+      "slug": "tc_satyr",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 90,
+      "training_point_cost": 0,
+      "id": 254,
+      "sprite_slug": "satyr",
+      "required_level": 16,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 3
+      },
+      "effects": [
+        {
+          "amount": 250,
+          "kind": "self_damage",
+          "school": "death"
+        },
+        {
+          "max": 250,
+          "kind": "heal",
+          "min": 250
+        }
+      ],
+      "slug": "tc_sacrifice",
+      "source_kind": "treasure_card",
+      "school": "death",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 255,
+      "sprite_slug": "sacrifice",
+      "required_level": 10,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 5
+      },
+      "effects": [
+        {
+          "rounds": 3,
+          "tick_total": 1101,
+          "kind": "hot",
+          "initial": 52
+        }
+      ],
+      "slug": "tc_regenerate",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 90,
+      "training_point_cost": 0,
+      "id": 256,
+      "sprite_slug": "regenerate",
+      "required_level": 22,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "max": 650,
+          "kind": "heal",
+          "min": 650
+        },
+        {
+          "kind": "add_absorb",
+          "amount": 400
+        }
+      ],
+      "slug": "tc_rebirth",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "all_allies",
+      "base_accuracy": 90,
+      "training_point_cost": 0,
+      "id": 257,
+      "sprite_slug": "rebirth",
+      "required_level": 42,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 400,
+          "kind": "heal",
+          "min": 400
+        }
+      ],
+      "slug": "tc_pixie",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "self_only",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 258,
+      "sprite_slug": "pixie",
+      "required_level": 5,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 65,
+          "kind": "heal",
+          "min": 65
+        }
+      ],
+      "slug": "tc_minor_blessing",
+      "source_kind": "treasure_card",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 259,
+      "sprite_slug": "minor_blessing",
+      "required_level": 1,
+      "max_copies": 4
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_wand_hit_fire",
+      "source_kind": "item_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 260,
+      "sprite_slug": "meteor_strike",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_wand_hit_ice",
+      "source_kind": "item_card",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 261,
+      "sprite_slug": "ice_wyvern",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "storm",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_wand_hit_storm",
+      "source_kind": "item_card",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 262,
+      "sprite_slug": "lightning_bats",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "myth",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_wand_hit_myth",
+      "source_kind": "item_card",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 263,
+      "sprite_slug": "minotaur",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_wand_hit_life",
+      "source_kind": "item_card",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 264,
+      "sprite_slug": "lifeclops",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "death",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_wand_hit_death",
+      "source_kind": "item_card",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 265,
+      "sprite_slug": "dark_sprite",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "balance",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_wand_hit_balance",
+      "source_kind": "item_card",
+      "school": "balance",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 266,
+      "sprite_slug": "locust_swarm",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 7000,
+          "target_self": false,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "school": "universal"
+        },
+        {
+          "value_bp": 3000,
+          "target_self": true,
+          "kind": "add_ward",
+          "ward_kind": "trap",
+          "school": "universal"
+        }
+      ],
+      "slug": "item_jewel_of_the_feint",
+      "source_kind": "item_card",
+      "school": "universal",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 267,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "fire",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "item_fire_blade_amulet",
+      "source_kind": "item_card",
+      "school": "fire",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 268,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "ice",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "item_ice_blade_amulet",
+      "source_kind": "item_card",
+      "school": "ice",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 269,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "storm",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "item_storm_blade_amulet",
+      "source_kind": "item_card",
+      "school": "storm",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 270,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "myth",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "item_myth_blade_amulet",
+      "source_kind": "item_card",
+      "school": "myth",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 271,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "life",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "item_life_blade_amulet",
+      "source_kind": "item_card",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 272,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "death",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "item_death_blade_amulet",
+      "source_kind": "item_card",
+      "school": "death",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 273,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "universal",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "item_balance_blade_amulet",
+      "source_kind": "item_card",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 274,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 250,
+          "kind": "heal",
+          "min": 250
+        }
+      ],
+      "slug": "item_healing_charm",
+      "source_kind": "item_card",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 275,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 400,
+          "kind": "heal",
+          "min": 400
+        }
+      ],
+      "slug": "item_healing_ring",
+      "source_kind": "item_card",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 276,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "fire",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_fire_wand_strike",
+      "source_kind": "item_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 277,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_ice_wand_strike",
+      "source_kind": "item_card",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 278,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "storm",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_storm_wand_strike",
+      "source_kind": "item_card",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 279,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "myth",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_myth_wand_strike",
+      "source_kind": "item_card",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 280,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "life",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_life_wand_strike",
+      "source_kind": "item_card",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 281,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "death",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_death_wand_strike",
+      "source_kind": "item_card",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 282,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "max": 25,
+          "kind": "damage",
+          "school": "balance",
+          "per_pip": null,
+          "min": 25
+        }
+      ],
+      "slug": "item_balance_wand_strike",
+      "source_kind": "item_card",
+      "school": "balance",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 283,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "fire",
+          "charm_kind": "damage_mod"
+        },
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "ice",
+          "charm_kind": "damage_mod"
+        },
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "storm",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "item_elemental_blade_charm",
+      "source_kind": "item_card",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 284,
+      "sprite_slug": "elemental_blade",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "life",
+          "charm_kind": "damage_mod"
+        },
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "death",
+          "charm_kind": "damage_mod"
+        },
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 3500,
+          "school": "myth",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "item_spirit_blade_charm",
+      "source_kind": "item_card",
+      "school": "balance",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 285,
+      "sprite_slug": "spirit_blade",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "ward_kind": "shield",
+          "value_bp": -5000,
+          "school": "universal",
+          "kind": "add_ward"
+        }
+      ],
+      "slug": "item_tower_shield_charm",
+      "source_kind": "item_card",
+      "school": "universal",
+      "target_kind": "single_ally",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 286,
+      "sprite_slug": "tower_shield",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "to": "ice",
+          "kind": "add_prism",
+          "from": "fire"
+        }
+      ],
+      "slug": "item_fire_prism_charm",
+      "source_kind": "item_card",
+      "school": "fire",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 287,
+      "sprite_slug": "fire_prism",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "to": "fire",
+          "kind": "add_prism",
+          "from": "ice"
+        }
+      ],
+      "slug": "item_ice_prism_charm",
+      "source_kind": "item_card",
+      "school": "ice",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 288,
+      "sprite_slug": "ice_prism",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "to": "myth",
+          "kind": "add_prism",
+          "from": "storm"
+        }
+      ],
+      "slug": "item_storm_prism_charm",
+      "source_kind": "item_card",
+      "school": "storm",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 289,
+      "sprite_slug": "storm_prism",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "to": "storm",
+          "kind": "add_prism",
+          "from": "myth"
+        }
+      ],
+      "slug": "item_myth_prism_charm",
+      "source_kind": "item_card",
+      "school": "myth",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 290,
+      "sprite_slug": "myth_prism",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "to": "death",
+          "kind": "add_prism",
+          "from": "life"
+        }
+      ],
+      "slug": "item_life_prism_charm",
+      "source_kind": "item_card",
+      "school": "life",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 291,
+      "sprite_slug": "life_prism",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "to": "life",
+          "kind": "add_prism",
+          "from": "death"
+        }
+      ],
+      "slug": "item_death_prism_charm",
+      "source_kind": "item_card",
+      "school": "death",
+      "target_kind": "single_enemy",
+      "base_accuracy": 100,
+      "training_point_cost": 0,
+      "id": 292,
+      "sprite_slug": "death_prism",
+      "required_level": 1,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "ward_kind": "trap",
+          "value_bp": 2500,
+          "school": "universal",
+          "kind": "add_ward"
+        }
+      ],
+      "slug": "item_school_trap_amulet",
+      "source_kind": "item_card",
+      "school": "universal",
+      "target_kind": "single_enemy",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 293,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "ward_kind": "shield",
+          "value_bp": -5000,
+          "school": "universal",
+          "kind": "add_ward"
+        }
+      ],
+      "slug": "item_school_shield_amulet",
+      "source_kind": "item_card",
+      "school": "universal",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 294,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 4000,
+          "school": "universal",
+          "charm_kind": "damage_mod"
+        }
+      ],
+      "slug": "item_minion_aid_charm",
+      "source_kind": "item_card",
+      "school": "universal",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 295,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "target_self": false,
+          "kind": "add_charm",
+          "value_bp": 1000,
+          "school": "universal",
+          "charm_kind": "accuracy_mod"
+        }
+      ],
+      "slug": "item_accuracy_charm",
+      "source_kind": "item_card",
+      "school": "universal",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 296,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "value_bp": 500,
+          "global_kind": "power_pip_chance_mod",
+          "school": "universal",
+          "kind": "set_global"
+        }
+      ],
+      "slug": "item_power_pip_charm",
+      "source_kind": "item_card",
+      "school": "universal",
+      "target_kind": "global_field",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 297,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 0
+      },
+      "effects": [
+        {
+          "kind": "reshuffle"
+        }
+      ],
+      "slug": "item_treasure_reshuffle",
+      "source_kind": "item_card",
+      "school": "universal",
+      "target_kind": "self_only",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 298,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 4
+      },
+      "effects": [
+        {
+          "max": 860,
+          "kind": "heal",
+          "min": 860
+        }
+      ],
+      "slug": "item_item_satyr",
+      "source_kind": "item_card",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 299,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 2
+      },
+      "effects": [
+        {
+          "max": 400,
+          "kind": "heal",
+          "min": 400
+        }
+      ],
+      "slug": "item_item_pixie",
+      "source_kind": "item_card",
+      "school": "life",
+      "target_kind": "single_ally",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 300,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "initial_min": 300,
+          "rounds": 3,
+          "tick_total": 360,
+          "school": "fire",
+          "initial_max": 300,
+          "kind": "dot",
+          "per_pip_tick_total": null
+        }
+      ],
+      "slug": "item_item_fire_dragon",
+      "source_kind": "item_card",
+      "school": "fire",
+      "target_kind": "all_enemies",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 301,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "max": 475,
+          "kind": "damage",
+          "school": "ice",
+          "per_pip": null,
+          "min": 475
+        },
+        {
+          "rounds": 1,
+          "kind": "apply_stun"
+        }
+      ],
+      "slug": "item_item_frost_giant",
+      "source_kind": "item_card",
+      "school": "ice",
+      "target_kind": "all_enemies",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 302,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "max": 690,
+          "kind": "damage",
+          "school": "storm",
+          "per_pip": null,
+          "min": 690
+        },
+        {
+          "rounds": 1,
+          "kind": "apply_stun"
+        }
+      ],
+      "slug": "item_item_storm_lord",
+      "source_kind": "item_card",
+      "school": "storm",
+      "target_kind": "all_enemies",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 303,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    },
+    {
+      "pip_cost": {
+        "fixed": 7
+      },
+      "effects": [
+        {
+          "max": 400,
+          "kind": "drain",
+          "drain_pct": 50,
+          "school": "death",
+          "min": 400
+        }
+      ],
+      "slug": "item_item_scarecrow",
+      "source_kind": "item_card",
+      "school": "death",
+      "target_kind": "all_enemies",
+      "base_accuracy": 80,
+      "training_point_cost": 0,
+      "id": 304,
+      "sprite_slug": "minotaur",
+      "required_level": 22,
+      "max_copies": 1
+    }
+  ],
+  "era": "classic-arc1-2009-2019",
+  "schema_version": 1
+}

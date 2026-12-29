@@ -1,0 +1,1762 @@
+{
+  "companions": [
+    {
+      "base_hp": 440,
+      "hp_per_level": 48,
+      "id": "companion_balance_buffer",
+      "min_level": 1,
+      "name_key": "companion.balance_buffer",
+      "role": "buffer",
+      "school": "balance",
+      "spell_ids": [
+        93,
+        91,
+        86,
+        70,
+        113,
+        66,
+        5,
+        56
+      ],
+      "sprite_slug": "wizard_balance"
+    },
+    {
+      "base_hp": 460,
+      "hp_per_level": 52,
+      "id": "companion_life_healer",
+      "min_level": 1,
+      "name_key": "companion.life_healer",
+      "role": "healer",
+      "school": "life",
+      "spell_ids": [
+        48,
+        53,
+        47,
+        49,
+        61,
+        103,
+        79,
+        10
+      ],
+      "sprite_slug": "wizard_life"
+    },
+    {
+      "base_hp": 430,
+      "hp_per_level": 46,
+      "id": "companion_death_support",
+      "min_level": 1,
+      "name_key": "companion.death_support",
+      "role": "flex",
+      "school": "death",
+      "spell_ids": [
+        118,
+        125,
+        75,
+        88,
+        170,
+        168,
+        169
+      ],
+      "sprite_slug": "wizard_death"
+    },
+    {
+      "base_hp": 500,
+      "hp_per_level": 58,
+      "id": "companion_ice_tank",
+      "min_level": 1,
+      "name_key": "companion.ice_tank",
+      "role": "buffer",
+      "school": "ice",
+      "spell_ids": [
+        96,
+        98,
+        112,
+        81,
+        35,
+        44,
+        25
+      ],
+      "sprite_slug": "wizard_ice"
+    },
+    {
+      "base_hp": 400,
+      "hp_per_level": 44,
+      "id": "companion_fire_hitter",
+      "min_level": 1,
+      "name_key": "companion.fire_hitter",
+      "role": "hitter",
+      "school": "fire",
+      "spell_ids": [
+        84,
+        116,
+        32,
+        2,
+        22,
+        33
+      ],
+      "sprite_slug": "wizard_fire"
+    },
+    {
+      "base_hp": 360,
+      "hp_per_level": 38,
+      "id": "companion_storm_hitter",
+      "min_level": 5,
+      "name_key": "companion.storm_hitter",
+      "role": "hitter",
+      "school": "storm",
+      "spell_ids": [
+        69,
+        94,
+        8,
+        11,
+        64,
+        172
+      ],
+      "sprite_slug": "wizard_storm"
+    },
+    {
+      "base_hp": 420,
+      "hp_per_level": 45,
+      "id": "companion_myth_breaker",
+      "min_level": 5,
+      "name_key": "companion.myth_breaker",
+      "role": "hitter",
+      "school": "myth",
+      "spell_ids": [
+        76,
+        139,
+        40,
+        21,
+        1,
+        171
+      ],
+      "sprite_slug": "wizard_myth"
+    }
+  ],
+  "decks": [
+    {
+      "id": "wizard_city_deck",
+      "item_cards": [],
+      "max_cards": 20,
+      "max_copies_per_spell": 4,
+      "max_tc": 8
+    },
+    {
+      "id": "krokotopia_deck",
+      "item_cards": [],
+      "max_cards": 25,
+      "max_copies_per_spell": 4,
+      "max_tc": 12
+    },
+    {
+      "id": "marleybone_deck",
+      "item_cards": [
+        296
+      ],
+      "max_cards": 30,
+      "max_copies_per_spell": 5,
+      "max_tc": 16
+    },
+    {
+      "id": "mooshu_deck",
+      "item_cards": [
+        286
+      ],
+      "max_cards": 36,
+      "max_copies_per_spell": 5,
+      "max_tc": 20
+    },
+    {
+      "id": "dragonspyre_deck",
+      "item_cards": [
+        286,
+        298
+      ],
+      "max_cards": 45,
+      "max_copies_per_spell": 6,
+      "max_tc": 24
+    }
+  ],
+  "gear_presets": [
+    {
+      "id": "gear_wizard_city_fire_lv1",
+      "item_cards": [
+        260
+      ],
+      "level": 1,
+      "name_key": "gear.gear_wizard_city_fire_lv1",
+      "school": "fire",
+      "stats": {
+        "accuracy_bonus": {},
+        "damage_pct": {},
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 400,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 0,
+        "resist_pct": {},
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_wizard_city_ice_lv1",
+      "item_cards": [
+        261
+      ],
+      "level": 1,
+      "name_key": "gear.gear_wizard_city_ice_lv1",
+      "school": "ice",
+      "stats": {
+        "accuracy_bonus": {},
+        "damage_pct": {},
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 450,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 0,
+        "resist_pct": {},
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_wizard_city_storm_lv1",
+      "item_cards": [
+        262
+      ],
+      "level": 1,
+      "name_key": "gear.gear_wizard_city_storm_lv1",
+      "school": "storm",
+      "stats": {
+        "accuracy_bonus": {},
+        "damage_pct": {},
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 380,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 0,
+        "resist_pct": {},
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_wizard_city_myth_lv1",
+      "item_cards": [
+        263
+      ],
+      "level": 1,
+      "name_key": "gear.gear_wizard_city_myth_lv1",
+      "school": "myth",
+      "stats": {
+        "accuracy_bonus": {},
+        "damage_pct": {},
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 410,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 0,
+        "resist_pct": {},
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_wizard_city_life_lv1",
+      "item_cards": [
+        264
+      ],
+      "level": 1,
+      "name_key": "gear.gear_wizard_city_life_lv1",
+      "school": "life",
+      "stats": {
+        "accuracy_bonus": {},
+        "damage_pct": {},
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 440,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 0,
+        "resist_pct": {},
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_wizard_city_death_lv1",
+      "item_cards": [
+        265
+      ],
+      "level": 1,
+      "name_key": "gear.gear_wizard_city_death_lv1",
+      "school": "death",
+      "stats": {
+        "accuracy_bonus": {},
+        "damage_pct": {},
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 420,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 0,
+        "resist_pct": {},
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_wizard_city_balance_lv1",
+      "item_cards": [
+        266
+      ],
+      "level": 1,
+      "name_key": "gear.gear_wizard_city_balance_lv1",
+      "school": "balance",
+      "stats": {
+        "accuracy_bonus": {},
+        "damage_pct": {},
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 430,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 0,
+        "resist_pct": {},
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_krokotopia_fire_lv12",
+      "item_cards": [
+        260,
+        287
+      ],
+      "level": 12,
+      "name_key": "gear.gear_krokotopia_fire_lv12",
+      "school": "fire",
+      "stats": {
+        "accuracy_bonus": {
+          "fire": 3
+        },
+        "damage_pct": {
+          "fire": 8
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 780,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 15,
+        "resist_pct": {
+          "balance": 3,
+          "death": 3,
+          "fire": 3,
+          "ice": 3,
+          "life": 3,
+          "myth": 3,
+          "storm": 3
+        },
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_krokotopia_ice_lv12",
+      "item_cards": [
+        261,
+        288
+      ],
+      "level": 12,
+      "name_key": "gear.gear_krokotopia_ice_lv12",
+      "school": "ice",
+      "stats": {
+        "accuracy_bonus": {
+          "ice": 3
+        },
+        "damage_pct": {
+          "ice": 8
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 920,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 15,
+        "resist_pct": {
+          "balance": 3,
+          "death": 3,
+          "fire": 3,
+          "ice": 3,
+          "life": 3,
+          "myth": 3,
+          "storm": 3
+        },
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_krokotopia_storm_lv12",
+      "item_cards": [
+        262,
+        289
+      ],
+      "level": 12,
+      "name_key": "gear.gear_krokotopia_storm_lv12",
+      "school": "storm",
+      "stats": {
+        "accuracy_bonus": {
+          "storm": 3
+        },
+        "damage_pct": {
+          "storm": 8
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 700,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 15,
+        "resist_pct": {
+          "balance": 3,
+          "death": 3,
+          "fire": 3,
+          "ice": 3,
+          "life": 3,
+          "myth": 3,
+          "storm": 3
+        },
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_krokotopia_myth_lv12",
+      "item_cards": [
+        263,
+        290
+      ],
+      "level": 12,
+      "name_key": "gear.gear_krokotopia_myth_lv12",
+      "school": "myth",
+      "stats": {
+        "accuracy_bonus": {
+          "myth": 3
+        },
+        "damage_pct": {
+          "myth": 8
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 800,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 15,
+        "resist_pct": {
+          "balance": 3,
+          "death": 3,
+          "fire": 3,
+          "ice": 3,
+          "life": 3,
+          "myth": 3,
+          "storm": 3
+        },
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_krokotopia_life_lv12",
+      "item_cards": [
+        264,
+        291
+      ],
+      "level": 12,
+      "name_key": "gear.gear_krokotopia_life_lv12",
+      "school": "life",
+      "stats": {
+        "accuracy_bonus": {
+          "life": 3
+        },
+        "damage_pct": {
+          "life": 8
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 900,
+        "outgoing_heal_pct": 5,
+        "pierce_pct": 0,
+        "power_pip_chance": 15,
+        "resist_pct": {
+          "balance": 3,
+          "death": 3,
+          "fire": 3,
+          "ice": 3,
+          "life": 3,
+          "myth": 3,
+          "storm": 3
+        },
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_krokotopia_death_lv12",
+      "item_cards": [
+        265,
+        292
+      ],
+      "level": 12,
+      "name_key": "gear.gear_krokotopia_death_lv12",
+      "school": "death",
+      "stats": {
+        "accuracy_bonus": {
+          "death": 3
+        },
+        "damage_pct": {
+          "death": 8
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 840,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 15,
+        "resist_pct": {
+          "balance": 3,
+          "death": 3,
+          "fire": 3,
+          "ice": 3,
+          "life": 3,
+          "myth": 3,
+          "storm": 3
+        },
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_krokotopia_balance_lv12",
+      "item_cards": [
+        266,
+        274
+      ],
+      "level": 12,
+      "name_key": "gear.gear_krokotopia_balance_lv12",
+      "school": "balance",
+      "stats": {
+        "accuracy_bonus": {
+          "balance": 3
+        },
+        "damage_pct": {
+          "balance": 8
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 860,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 15,
+        "resist_pct": {
+          "balance": 3,
+          "death": 3,
+          "fire": 3,
+          "ice": 3,
+          "life": 3,
+          "myth": 3,
+          "storm": 3
+        },
+        "starting_power_pips": 0,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_marleybone_fire_lv22",
+      "item_cards": [
+        260,
+        268,
+        287
+      ],
+      "level": 22,
+      "name_key": "gear.gear_marleybone_fire_lv22",
+      "school": "fire",
+      "stats": {
+        "accuracy_bonus": {
+          "fire": 6
+        },
+        "damage_pct": {
+          "fire": 16
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 1250,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 35,
+        "resist_pct": {
+          "balance": 8,
+          "death": 8,
+          "fire": 8,
+          "ice": 8,
+          "life": 8,
+          "myth": 8,
+          "storm": 8
+        },
+        "starting_power_pips": 1,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_marleybone_ice_lv22",
+      "item_cards": [
+        261,
+        269,
+        286,
+        288
+      ],
+      "level": 22,
+      "name_key": "gear.gear_marleybone_ice_lv22",
+      "school": "ice",
+      "stats": {
+        "accuracy_bonus": {
+          "ice": 6
+        },
+        "damage_pct": {
+          "ice": 16
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 1500,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 35,
+        "resist_pct": {
+          "balance": 8,
+          "death": 8,
+          "fire": 8,
+          "ice": 8,
+          "life": 8,
+          "myth": 8,
+          "storm": 8
+        },
+        "starting_power_pips": 1,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_marleybone_storm_lv22",
+      "item_cards": [
+        262,
+        270,
+        289
+      ],
+      "level": 22,
+      "name_key": "gear.gear_marleybone_storm_lv22",
+      "school": "storm",
+      "stats": {
+        "accuracy_bonus": {
+          "storm": 6
+        },
+        "damage_pct": {
+          "storm": 16
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 1120,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 35,
+        "resist_pct": {
+          "balance": 8,
+          "death": 8,
+          "fire": 8,
+          "ice": 8,
+          "life": 8,
+          "myth": 8,
+          "storm": 8
+        },
+        "starting_power_pips": 1,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_marleybone_myth_lv22",
+      "item_cards": [
+        263,
+        271,
+        290
+      ],
+      "level": 22,
+      "name_key": "gear.gear_marleybone_myth_lv22",
+      "school": "myth",
+      "stats": {
+        "accuracy_bonus": {
+          "myth": 6
+        },
+        "damage_pct": {
+          "myth": 16
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 1280,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 35,
+        "resist_pct": {
+          "balance": 8,
+          "death": 8,
+          "fire": 8,
+          "ice": 8,
+          "life": 8,
+          "myth": 8,
+          "storm": 8
+        },
+        "starting_power_pips": 1,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_marleybone_life_lv22",
+      "item_cards": [
+        264,
+        272,
+        291
+      ],
+      "level": 22,
+      "name_key": "gear.gear_marleybone_life_lv22",
+      "school": "life",
+      "stats": {
+        "accuracy_bonus": {
+          "life": 6
+        },
+        "damage_pct": {
+          "life": 16
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 1450,
+        "outgoing_heal_pct": 5,
+        "pierce_pct": 0,
+        "power_pip_chance": 35,
+        "resist_pct": {
+          "balance": 8,
+          "death": 8,
+          "fire": 8,
+          "ice": 8,
+          "life": 8,
+          "myth": 8,
+          "storm": 8
+        },
+        "starting_power_pips": 1,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_marleybone_death_lv22",
+      "item_cards": [
+        265,
+        273,
+        292
+      ],
+      "level": 22,
+      "name_key": "gear.gear_marleybone_death_lv22",
+      "school": "death",
+      "stats": {
+        "accuracy_bonus": {
+          "death": 6
+        },
+        "damage_pct": {
+          "death": 16
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 1350,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 35,
+        "resist_pct": {
+          "balance": 8,
+          "death": 8,
+          "fire": 8,
+          "ice": 8,
+          "life": 8,
+          "myth": 8,
+          "storm": 8
+        },
+        "starting_power_pips": 1,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_marleybone_balance_lv22",
+      "item_cards": [
+        266,
+        274,
+        284,
+        285
+      ],
+      "level": 22,
+      "name_key": "gear.gear_marleybone_balance_lv22",
+      "school": "balance",
+      "stats": {
+        "accuracy_bonus": {
+          "balance": 6
+        },
+        "damage_pct": {
+          "balance": 16
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 1400,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 35,
+        "resist_pct": {
+          "balance": 8,
+          "death": 8,
+          "fire": 8,
+          "ice": 8,
+          "life": 8,
+          "myth": 8,
+          "storm": 8
+        },
+        "starting_power_pips": 1,
+        "starting_white_pips": 1
+      }
+    },
+    {
+      "id": "gear_olympus_zeus_fire_lv30",
+      "item_cards": [
+        260,
+        268,
+        287
+      ],
+      "level": 30,
+      "name_key": "gear.gear_olympus_zeus_fire_lv30",
+      "school": "fire",
+      "stats": {
+        "accuracy_bonus": {
+          "fire": 10
+        },
+        "damage_pct": {
+          "fire": 28
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 1750,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 50,
+        "resist_pct": {
+          "balance": 15,
+          "death": 15,
+          "fire": 15,
+          "ice": 15,
+          "life": 15,
+          "myth": 15,
+          "storm": 15
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_olympus_zeus_ice_lv30",
+      "item_cards": [
+        261,
+        269,
+        286,
+        288
+      ],
+      "level": 30,
+      "name_key": "gear.gear_olympus_zeus_ice_lv30",
+      "school": "ice",
+      "stats": {
+        "accuracy_bonus": {
+          "ice": 10
+        },
+        "damage_pct": {
+          "ice": 28
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2150,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 50,
+        "resist_pct": {
+          "balance": 15,
+          "death": 15,
+          "fire": 15,
+          "ice": 15,
+          "life": 15,
+          "myth": 15,
+          "storm": 15
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_olympus_zeus_storm_lv30",
+      "item_cards": [
+        262,
+        270,
+        289
+      ],
+      "level": 30,
+      "name_key": "gear.gear_olympus_zeus_storm_lv30",
+      "school": "storm",
+      "stats": {
+        "accuracy_bonus": {
+          "storm": 10
+        },
+        "damage_pct": {
+          "storm": 28
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 1550,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 50,
+        "resist_pct": {
+          "balance": 15,
+          "death": 15,
+          "fire": 15,
+          "ice": 15,
+          "life": 15,
+          "myth": 15,
+          "storm": 15
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_olympus_zeus_myth_lv30",
+      "item_cards": [
+        263,
+        271,
+        290
+      ],
+      "level": 30,
+      "name_key": "gear.gear_olympus_zeus_myth_lv30",
+      "school": "myth",
+      "stats": {
+        "accuracy_bonus": {
+          "myth": 10
+        },
+        "damage_pct": {
+          "myth": 28
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 1800,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 50,
+        "resist_pct": {
+          "balance": 15,
+          "death": 15,
+          "fire": 15,
+          "ice": 15,
+          "life": 15,
+          "myth": 15,
+          "storm": 15
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_olympus_zeus_life_lv30",
+      "item_cards": [
+        264,
+        272,
+        291
+      ],
+      "level": 30,
+      "name_key": "gear.gear_olympus_zeus_life_lv30",
+      "school": "life",
+      "stats": {
+        "accuracy_bonus": {
+          "life": 10
+        },
+        "damage_pct": {
+          "life": 28
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2050,
+        "outgoing_heal_pct": 10,
+        "pierce_pct": 0,
+        "power_pip_chance": 50,
+        "resist_pct": {
+          "balance": 15,
+          "death": 15,
+          "fire": 15,
+          "ice": 15,
+          "life": 15,
+          "myth": 15,
+          "storm": 15
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_olympus_zeus_death_lv30",
+      "item_cards": [
+        265,
+        273,
+        292
+      ],
+      "level": 30,
+      "name_key": "gear.gear_olympus_zeus_death_lv30",
+      "school": "death",
+      "stats": {
+        "accuracy_bonus": {
+          "death": 10
+        },
+        "damage_pct": {
+          "death": 28
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 1900,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 50,
+        "resist_pct": {
+          "balance": 15,
+          "death": 15,
+          "fire": 15,
+          "ice": 15,
+          "life": 15,
+          "myth": 15,
+          "storm": 15
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_olympus_zeus_balance_lv30",
+      "item_cards": [
+        266,
+        274,
+        284,
+        285
+      ],
+      "level": 30,
+      "name_key": "gear.gear_olympus_zeus_balance_lv30",
+      "school": "balance",
+      "stats": {
+        "accuracy_bonus": {
+          "balance": 10
+        },
+        "damage_pct": {
+          "balance": 28
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 1950,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 50,
+        "resist_pct": {
+          "balance": 15,
+          "death": 15,
+          "fire": 15,
+          "ice": 15,
+          "life": 15,
+          "myth": 15,
+          "storm": 15
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_fire_lv42",
+      "item_cards": [
+        260,
+        268,
+        287
+      ],
+      "level": 42,
+      "name_key": "gear.gear_dragonspyre_fire_lv42",
+      "school": "fire",
+      "stats": {
+        "accuracy_bonus": {
+          "fire": 13
+        },
+        "damage_pct": {
+          "fire": 38
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2300,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 65,
+        "resist_pct": {
+          "balance": 20,
+          "death": 20,
+          "fire": 20,
+          "ice": 20,
+          "life": 20,
+          "myth": 20,
+          "storm": 20
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_ice_lv42",
+      "item_cards": [
+        261,
+        269,
+        286,
+        288
+      ],
+      "level": 42,
+      "name_key": "gear.gear_dragonspyre_ice_lv42",
+      "school": "ice",
+      "stats": {
+        "accuracy_bonus": {
+          "ice": 13
+        },
+        "damage_pct": {
+          "ice": 38
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2800,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 65,
+        "resist_pct": {
+          "balance": 20,
+          "death": 20,
+          "fire": 20,
+          "ice": 20,
+          "life": 20,
+          "myth": 20,
+          "storm": 20
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_storm_lv42",
+      "item_cards": [
+        262,
+        270,
+        289
+      ],
+      "level": 42,
+      "name_key": "gear.gear_dragonspyre_storm_lv42",
+      "school": "storm",
+      "stats": {
+        "accuracy_bonus": {
+          "storm": 13
+        },
+        "damage_pct": {
+          "storm": 38
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2050,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 65,
+        "resist_pct": {
+          "balance": 20,
+          "death": 20,
+          "fire": 20,
+          "ice": 20,
+          "life": 20,
+          "myth": 20,
+          "storm": 20
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_myth_lv42",
+      "item_cards": [
+        263,
+        271,
+        290
+      ],
+      "level": 42,
+      "name_key": "gear.gear_dragonspyre_myth_lv42",
+      "school": "myth",
+      "stats": {
+        "accuracy_bonus": {
+          "myth": 13
+        },
+        "damage_pct": {
+          "myth": 38
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2350,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 65,
+        "resist_pct": {
+          "balance": 20,
+          "death": 20,
+          "fire": 20,
+          "ice": 20,
+          "life": 20,
+          "myth": 20,
+          "storm": 20
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_life_lv42",
+      "item_cards": [
+        264,
+        272,
+        291
+      ],
+      "level": 42,
+      "name_key": "gear.gear_dragonspyre_life_lv42",
+      "school": "life",
+      "stats": {
+        "accuracy_bonus": {
+          "life": 13
+        },
+        "damage_pct": {
+          "life": 38
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2700,
+        "outgoing_heal_pct": 10,
+        "pierce_pct": 0,
+        "power_pip_chance": 65,
+        "resist_pct": {
+          "balance": 20,
+          "death": 20,
+          "fire": 20,
+          "ice": 20,
+          "life": 20,
+          "myth": 20,
+          "storm": 20
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_death_lv42",
+      "item_cards": [
+        265,
+        273,
+        292
+      ],
+      "level": 42,
+      "name_key": "gear.gear_dragonspyre_death_lv42",
+      "school": "death",
+      "stats": {
+        "accuracy_bonus": {
+          "death": 13
+        },
+        "damage_pct": {
+          "death": 38
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2450,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 65,
+        "resist_pct": {
+          "balance": 20,
+          "death": 20,
+          "fire": 20,
+          "ice": 20,
+          "life": 20,
+          "myth": 20,
+          "storm": 20
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_balance_lv42",
+      "item_cards": [
+        266,
+        274,
+        284,
+        285
+      ],
+      "level": 42,
+      "name_key": "gear.gear_dragonspyre_balance_lv42",
+      "school": "balance",
+      "stats": {
+        "accuracy_bonus": {
+          "balance": 13
+        },
+        "damage_pct": {
+          "balance": 38
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2550,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 65,
+        "resist_pct": {
+          "balance": 20,
+          "death": 20,
+          "fire": 20,
+          "ice": 20,
+          "life": 20,
+          "myth": 20,
+          "storm": 20
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_fire_lv50",
+      "item_cards": [
+        260,
+        268,
+        287
+      ],
+      "level": 50,
+      "name_key": "gear.gear_dragonspyre_fire_lv50",
+      "school": "fire",
+      "stats": {
+        "accuracy_bonus": {
+          "fire": 16
+        },
+        "damage_pct": {
+          "fire": 50
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2750,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 75,
+        "resist_pct": {
+          "balance": 28,
+          "death": 28,
+          "fire": 28,
+          "ice": 28,
+          "life": 28,
+          "myth": 28,
+          "storm": 28
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_ice_lv50",
+      "item_cards": [
+        261,
+        269,
+        286,
+        288
+      ],
+      "level": 50,
+      "name_key": "gear.gear_dragonspyre_ice_lv50",
+      "school": "ice",
+      "stats": {
+        "accuracy_bonus": {
+          "ice": 16
+        },
+        "damage_pct": {
+          "ice": 50
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 3400,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 75,
+        "resist_pct": {
+          "balance": 28,
+          "death": 28,
+          "fire": 28,
+          "ice": 28,
+          "life": 28,
+          "myth": 28,
+          "storm": 28
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_storm_lv50",
+      "item_cards": [
+        262,
+        270,
+        289
+      ],
+      "level": 50,
+      "name_key": "gear.gear_dragonspyre_storm_lv50",
+      "school": "storm",
+      "stats": {
+        "accuracy_bonus": {
+          "storm": 16
+        },
+        "damage_pct": {
+          "storm": 50
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2450,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 75,
+        "resist_pct": {
+          "balance": 28,
+          "death": 28,
+          "fire": 28,
+          "ice": 28,
+          "life": 28,
+          "myth": 28,
+          "storm": 28
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_myth_lv50",
+      "item_cards": [
+        263,
+        271,
+        290
+      ],
+      "level": 50,
+      "name_key": "gear.gear_dragonspyre_myth_lv50",
+      "school": "myth",
+      "stats": {
+        "accuracy_bonus": {
+          "myth": 16
+        },
+        "damage_pct": {
+          "myth": 50
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2800,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 75,
+        "resist_pct": {
+          "balance": 28,
+          "death": 28,
+          "fire": 28,
+          "ice": 28,
+          "life": 28,
+          "myth": 28,
+          "storm": 28
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_life_lv50",
+      "item_cards": [
+        264,
+        272,
+        291
+      ],
+      "level": 50,
+      "name_key": "gear.gear_dragonspyre_life_lv50",
+      "school": "life",
+      "stats": {
+        "accuracy_bonus": {
+          "life": 16
+        },
+        "damage_pct": {
+          "life": 50
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 3250,
+        "outgoing_heal_pct": 10,
+        "pierce_pct": 0,
+        "power_pip_chance": 75,
+        "resist_pct": {
+          "balance": 28,
+          "death": 28,
+          "fire": 28,
+          "ice": 28,
+          "life": 28,
+          "myth": 28,
+          "storm": 28
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_death_lv50",
+      "item_cards": [
+        265,
+        273,
+        292
+      ],
+      "level": 50,
+      "name_key": "gear.gear_dragonspyre_death_lv50",
+      "school": "death",
+      "stats": {
+        "accuracy_bonus": {
+          "death": 16
+        },
+        "damage_pct": {
+          "death": 50
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 2950,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 75,
+        "resist_pct": {
+          "balance": 28,
+          "death": 28,
+          "fire": 28,
+          "ice": 28,
+          "life": 28,
+          "myth": 28,
+          "storm": 28
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    },
+    {
+      "id": "gear_dragonspyre_balance_lv50",
+      "item_cards": [
+        266,
+        274,
+        284,
+        285
+      ],
+      "level": 50,
+      "name_key": "gear.gear_dragonspyre_balance_lv50",
+      "school": "balance",
+      "stats": {
+        "accuracy_bonus": {
+          "balance": 16
+        },
+        "damage_pct": {
+          "balance": 50
+        },
+        "flat_damage": {},
+        "flat_resist": {},
+        "incoming_heal_pct": 0,
+        "max_hp": 3050,
+        "outgoing_heal_pct": 0,
+        "pierce_pct": 0,
+        "power_pip_chance": 75,
+        "resist_pct": {
+          "balance": 28,
+          "death": 28,
+          "fire": 28,
+          "ice": 28,
+          "life": 28,
+          "myth": 28,
+          "storm": 28
+        },
+        "starting_power_pips": 2,
+        "starting_white_pips": 0
+      }
+    }
+  ],
+  "minions": [
+    {
+      "id": "golem",
+      "max_hp": 120,
+      "school": "myth",
+      "spells": [
+        1
+      ],
+      "starting_power_pips": 0,
+      "starting_white_pips": 1
+    },
+    {
+      "id": "troll",
+      "max_hp": 220,
+      "school": "myth",
+      "spells": [
+        1
+      ],
+      "starting_power_pips": 0,
+      "starting_white_pips": 1
+    },
+    {
+      "id": "cyclops",
+      "max_hp": 360,
+      "school": "myth",
+      "spells": [
+        1
+      ],
+      "starting_power_pips": 0,
+      "starting_white_pips": 1
+    },
+    {
+      "id": "minotaur",
+      "max_hp": 650,
+      "school": "myth",
+      "spells": [
+        1
+      ],
+      "starting_power_pips": 0,
+      "starting_white_pips": 1
+    },
+    {
+      "id": "living_puppet",
+      "max_hp": 150,
+      "school": "myth",
+      "spells": [
+        1
+      ],
+      "starting_power_pips": 0,
+      "starting_white_pips": 1
+    },
+    {
+      "id": "animate",
+      "max_hp": 450,
+      "school": "death",
+      "spells": [
+        39
+      ],
+      "starting_power_pips": 0,
+      "starting_white_pips": 1
+    },
+    {
+      "id": "sprite_guardian",
+      "max_hp": 350,
+      "school": "life",
+      "spells": [
+        9
+      ],
+      "starting_power_pips": 0,
+      "starting_white_pips": 1
+    },
+    {
+      "id": "fire_elemental",
+      "max_hp": 420,
+      "school": "fire",
+      "spells": [
+        2
+      ],
+      "starting_power_pips": 0,
+      "starting_white_pips": 1
+    },
+    {
+      "id": "ice_guardian",
+      "max_hp": 550,
+      "school": "ice",
+      "spells": [
+        16
+      ],
+      "starting_power_pips": 0,
+      "starting_white_pips": 1
+    },
+    {
+      "id": "storm_elemental",
+      "max_hp": 380,
+      "school": "storm",
+      "spells": [
+        8
+      ],
+      "starting_power_pips": 0,
+      "starting_white_pips": 1
+    },
+    {
+      "id": "mander",
+      "max_hp": 300,
+      "school": "balance",
+      "spells": [
+        5
+      ],
+      "starting_power_pips": 0,
+      "starting_white_pips": 1
+    },
+    {
+      "id": "spectral_minion",
+      "max_hp": 450,
+      "school": "balance",
+      "spells": [
+        5
+      ],
+      "starting_power_pips": 0,
+      "starting_white_pips": 1
+    }
+  ],
+  "schema_version": 1
+}

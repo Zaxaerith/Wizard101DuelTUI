@@ -1,0 +1,84 @@
+# SPDX-License-Identifier: GPL-3.0-only
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  check-and-test:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: linux-x86_64
+            os: ubuntu-latest
+            exe_suffix: ""
+          - name: macos-aarch64
+            os: macos-latest
+            exe_suffix: ""
+          - name: windows-x86_64
+            os: windows-latest
+            exe_suffix: ".exe"
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Linux gamepad system libraries
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pkg-config libudev-dev
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: ${{ matrix.name }}
+
+      - name: Run Python data, sprite, and compliance gates
+        run: |
+          python tools/validate_data.py
+          python tools/sync_manifest.py --check
+          python tools/sprite_qa.py --check
+          python tools/public_source_check.py --check-dmca-strip
+
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+
+      - name: Clippy
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+
+      - name: Test workspace
+        run: cargo test --workspace --locked
+
+      - name: Build release binaries
+        run: cargo build --release --workspace --locked
+
+      - name: Smoke test release binaries and WDI v1 engine
+        shell: bash
+        run: |
+          set -euo pipefail
+          game="target/release/wdt${{ matrix.exe_suffix }}"
+          engine="target/release/wdt-engine${{ matrix.exe_suffix }}"
+          "$game" --version
+          "$game" --help
+          "$engine" --version
+          "$engine" --help
+          python tools/sample_wdi_bot.py "$engine"
